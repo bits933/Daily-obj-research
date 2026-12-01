@@ -1,0 +1,446 @@
+{
+ "worker": "w07",
+ "platform_scope": "Tech review sites and enthusiast forums (MacRumors forums, Android Central, 9to5, Tom's Guide, Android Authority, Wirecutter via summaries). Limitations: WebFetch blocked on all hosts (DNS), WebSearch budget exhausted after ~15 queries; records are from search snippets only.",
+ "queries_run": [
+  "wirecutter best iphone case",
+  "macrumors forum case with kickstand",
+  "macrumors wallet case thread (rate-limited)",
+  "xda forum phone case features wish",
+  "android central forum best case features",
+  "the verge phone case magsafe kickstand",
+  "9to5mac case with camera control button",
+  "tom's guide best phone case features",
+  "macrumors wallet case iphone card slot thread",
+  "macrumors forum iphone case built in screen protector opinions",
+  "macrumors forum case with lanyard hole wrist strap iphone",
+  "macrumors Apple touch-sensitive layers built into official iPhone cases",
+  "xda forums pixel case wishlist magnets qi2",
+  "android authority best pixel 10 cases features kickstand magnetic",
+  "iphone case airtag slot built in forum macrumors"
+ ],
+ "records": [
+  {
+   "feature": "kickstand",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/best-kickstand-case.2325280",
+   "evidence": "Recurring MacRumors threads across iPhone generations ask for cases with built-in kickstands.",
+   "signal": "want",
+   "weight": 4
+  },
+  {
+   "feature": "kickstand durability",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/shell-type-case-with-built-in-stand.911846",
+   "evidence": "Posters said built-in kickstands are not very durable; stand falls out easily without the phone in the case.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "kickstand (Spigen Tough Armor flimsy)",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/iphone-6-plus-cases-with-kickstand.1793055",
+   "evidence": "Spigen Tough Armor kickstand described as very flimsy and cheap feeling.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "kickstand vs MagSafe compatibility",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/magsafe-compatible-kickstand-case.2268330",
+   "evidence": "Tough Armor thickness reported as incompatible with MagSafe; users want kickstand cases that still work with MagSafe.",
+   "signal": "complaint",
+   "weight": 4
+  },
+  {
+   "feature": "portrait and landscape kickstand",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/kickstand-case.1948187",
+   "evidence": "Common complaint: some kickstands only work landscape; Seidio cases offered landscape only.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "flush-folding kickstand",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://macrumors.com/2026/09/09/iphone-duo-gets-its-own-case-and-folio/",
+   "evidence": "Apple iPhone Duo case kickstand snaps flush when not in use and props at a range of angles.",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "magnetic kickstand case",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://9to5mac.com/2023/06/19/zeera-launches-new-magsafe-case-with-magnetic-kickstand-hands-on/",
+   "evidence": "Zeera MagSafe case with magnetic kickstand reviewed by 9to5Mac for iPhone 12 and newer.",
+   "signal": "praise",
+   "weight": 3
+  },
+  {
+   "feature": "ring that opens into stand",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://9to5mac.com/2026/11/01/heres-the-best-option-for-an-iphone-duo-kickstand/",
+   "evidence": "UPRO Ostand-style case: flush-closing aluminum ring that opens into a stand.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "kickstand wallet too tall/low quality",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://9to5mac.com/2020/12/10/third-party-magsafe-wallet/",
+   "evidence": "MagSafe wallets that become kickstands sit too tall; buyers report $30 third-party ones fell apart after months.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "MagSafe grip with kickstand",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://www.techradar.com/phones/iphone/this-new-popsockets-kick-out-grip-and-stand-solves-iphone-videographers-biggest-popsocket-problem",
+   "evidence": "PopSockets Kick-Out grip and stand works both orientations; praised for videographers.",
+   "signal": "praise",
+   "weight": 3
+  },
+  {
+   "feature": "grip must be removed for wireless charging",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://www.bestbuy.com/site/reviews/casetify-snappy-ripple-grip-stand-oat/6639034",
+   "evidence": "Reviewers note the Casetify Ripple grip stand must be removed to wirelessly charge or mount.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "card wallet case",
+   "category": "storage",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/any-iphone-case-that-also-doubles-as-a-wallet.329745/page-7",
+   "evidence": "Long-running MacRumors thread asking for an iPhone case that doubles as a wallet.",
+   "signal": "want",
+   "weight": 5
+  },
+  {
+   "feature": "wallet case bulk",
+   "category": "storage",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/the-iphone-5-credit-card-case-thread.1446808/page-12",
+   "evidence": "Users repeatedly say bulk is the main drawback; one said a Speck card case made the phone huge.",
+   "signal": "complaint",
+   "weight": 4
+  },
+  {
+   "feature": "card slot lid stays closed",
+   "category": "storage",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/the-iphone-5-credit-card-case-thread.1446808/page-12",
+   "evidence": "Poster worried slim flap-style card cases won't stay shut with only one or two cards.",
+   "signal": "complaint",
+   "weight": 2
+  },
+  {
+   "feature": "sleeve wallet blocks screen access",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://www.macrumors.com/review/danny-p-leather-wallet/",
+   "evidence": "Sleeve-style wallet prevents immediate screen access, noted by commenters.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "detachable magnetic wallet",
+   "category": "storage",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/apple-leather-wallet-order-thread.2261009/page-30",
+   "evidence": "MagSafe Wallet valued because it can be split off from the phone, unlike a folio.",
+   "signal": "praise",
+   "weight": 3
+  },
+  {
+   "feature": "MagSafe wallet working through case",
+   "category": "storage",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/airtag-wallet-yet.2292668/page-3",
+   "evidence": "Poster wants a MagSafe wallet holding license and dive card that works with their iPhone case.",
+   "signal": "want",
+   "weight": 3
+  },
+  {
+   "feature": "AirTag slot",
+   "category": "tech_smart",
+   "platform": "blog_review",
+   "source_url": "https://9to5mac.com/?p=1016931",
+   "evidence": "SUPCASE MagSafe wallet AirTag slot praised: tracking without being locked into a battery you cannot change.",
+   "signal": "praise",
+   "weight": 3
+  },
+  {
+   "feature": "AirTag slot build quality",
+   "category": "tech_smart",
+   "platform": "blog_review",
+   "source_url": "https://www.inverse.com/input/reviews/airtag-wallets-shady-world",
+   "evidence": "Input review: AirTag slot on one wallet looked stitched on afterward from scrap material; quality varies.",
+   "signal": "complaint",
+   "weight": 2
+  },
+  {
+   "feature": "lanyard / wrist strap holes",
+   "category": "grip_carry",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/lanyard-wrist-strap-case-option.1785621",
+   "evidence": "Many threads ask for cases with lanyard or wrist-strap attachment; Ringke Fusion has two side holes.",
+   "signal": "want",
+   "weight": 4
+  },
+  {
+   "feature": "lanyard hole durability",
+   "category": "grip_carry",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/lanyard-wrist-strap-case-option.1785621",
+   "evidence": "Lanyard holes on the soft bumper reportedly did not hold up well in use.",
+   "signal": "complaint",
+   "weight": 2
+  },
+  {
+   "feature": "DIY lanyard holes",
+   "category": "grip_carry",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/lanyard-wrist-strap-case-option.1785621",
+   "evidence": "Users drill holes in hard cases or stick tab-and-loop kits to swap wrist and neck straps.",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "lanyard attachment official case",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://www.macrumors.com/2025/08/18/iphone-17-lanyard-case-rumor/",
+   "evidence": "Rumor: Apple iPhone 17 cases with lanyard option; community interest high.",
+   "signal": "want",
+   "weight": 3
+  },
+  {
+   "feature": "magnetic crossbody strap",
+   "category": "grip_carry",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/iphone-17s-crossbody-strap-accessory-to-feature-magnetic-design.2464190/page-4",
+   "evidence": "MacRumors thread discusses magnetic crossbody strap accessory for iPhone 17.",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "lanyard eyelets",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://www.tomsguide.com/phones/i-test-all-kinds-of-phone-cases-these-are-my-6-favorites-with-black-friday-discounts",
+   "evidence": "Tom's Guide tester values cases with eyelets for lanyards and wrist straps.",
+   "signal": "want",
+   "weight": 3
+  },
+  {
+   "feature": "drop protection rating (4ft+)",
+   "category": "protection",
+   "platform": "blog_review",
+   "source_url": "https://www.tomsguide.com/phones/i-test-all-kinds-of-phone-cases-these-are-my-6-favorites-with-black-friday-discounts",
+   "evidence": "Reviewer suggests cases rated for at least 4 feet of drop protection.",
+   "signal": "want",
+   "weight": 4
+  },
+  {
+   "feature": "color variety",
+   "category": "aesthetic_personal",
+   "platform": "blog_review",
+   "source_url": "https://www.tomsguide.com/phones/i-test-all-kinds-of-phone-cases-these-are-my-6-favorites-with-black-friday-discounts",
+   "evidence": "Tom's Guide reviewer wants more color options.",
+   "signal": "want",
+   "weight": 3
+  },
+  {
+   "feature": "built-in screen protector (rainbowing/gaps)",
+   "category": "protection",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/cases-without-built-in-screen-protectors.1780498",
+   "evidence": "Built-in protectors reportedly suffer rainbowing, air pillowing, reduced touch responsiveness; many prefer choosing their own.",
+   "signal": "complaint",
+   "weight": 4
+  },
+  {
+   "feature": "built-in screen protector gap/dirt",
+   "category": "protection",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/iphone-case-with-built-in-screen-protector.1786596",
+   "evidence": "Tech21 Patriot owner reported gap between protector and screen; dirt trapped under built-in layers.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "integrated screen protector praise",
+   "category": "protection",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/review-thule-atmos-x4-for-iphone-6.1897727",
+   "evidence": "Thule Atmos X4 called best case with integrated screen protector combo by one poster.",
+   "signal": "praise",
+   "weight": 2
+  },
+  {
+   "feature": "stacking protector workaround",
+   "category": "protection",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/otterbox-experiences.1447632",
+   "evidence": "Users stack a regular screen protector under the case's built-in one for double protection.",
+   "signal": "idea",
+   "weight": 1
+  },
+  {
+   "feature": "camera control button cover",
+   "category": "camera",
+   "platform": "blog_review",
+   "source_url": "https://9to5toys.com/2024/09/15/iphone-16-cases-camera-control-button/",
+   "evidence": "iPhone 16 cases split between cutouts and conductive Camera Control button covers (Apple, Beats, OtterBox, Spigen).",
+   "signal": "want",
+   "weight": 4
+  },
+  {
+   "feature": "camera control cutout ergonomics",
+   "category": "camera",
+   "platform": "blog_review",
+   "source_url": "https://www.cultofmac.com/buying-guides/camera-control-iphone-case",
+   "evidence": "Slim cutout cases work great for Camera Control; heavy-duty cases have poor ergonomics.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "conductive button limited designs",
+   "category": "camera",
+   "platform": "blog_review",
+   "source_url": "https://9to5toys.com/?p=1083068",
+   "evidence": "OtterBox Lumen conductive Camera Control button works perfectly but with limited design options.",
+   "signal": "complaint",
+   "weight": 2
+  },
+  {
+   "feature": "camera control cases demanded",
+   "category": "camera",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/16-series-covers-with-camera-control-please.2446243",
+   "evidence": "MacRumors thread titled requesting 16-series covers with Camera Control support.",
+   "signal": "want",
+   "weight": 3
+  },
+  {
+   "feature": "touch-sensitive case controls",
+   "category": "tech_smart",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/apple-exploring-touch-sensitive-layers-built-into-official-iphone-cases.2471313/page-2",
+   "evidence": "Rumored Apple cases with touch-sensitive layers acting as extra buttons, e.g. relocated volume and camera control.",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "second display on back",
+   "category": "tech_smart",
+   "platform": "blog_review",
+   "source_url": "https://www.androidauthority.com/selfix-case-second-screen-3624677",
+   "evidence": "Selfix iPhone 17 Pro case adds rear display for selfie preview using main camera.",
+   "signal": "idea",
+   "weight": 4
+  },
+  {
+   "feature": "microSD slot in case",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://www.androidauthority.com/selfix-case-second-screen-3624677",
+   "evidence": "Selfix case has microSD slot for up to 2TB extra storage; commenter: we want SD card cases.",
+   "signal": "want",
+   "weight": 4
+  },
+  {
+   "feature": "wireless charging case",
+   "category": "power_charging",
+   "platform": "forum",
+   "source_url": "https://forum.pine64.org/showthread.php?tid=16244",
+   "evidence": "PINE64 forum thread: mobile case wanted with wireless charging.",
+   "signal": "want",
+   "weight": 3
+  },
+  {
+   "feature": "removable back plate for mods",
+   "category": "other",
+   "platform": "forum",
+   "source_url": "https://forums.androidcentral.com/threads/case.900630/",
+   "evidence": "Android Central user wanted case/holster with removable back plate so modular accessories work.",
+   "signal": "want",
+   "weight": 2
+  },
+  {
+   "feature": "built-in Qi2 magnets",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://www.androidauthority.com/survey-google-pixel-10-qi2-magnets-3584343",
+   "evidence": "Android users want magnets in cases for Qi2 alignment; some Qi2 Ready cases lack orientation magnet.",
+   "signal": "want",
+   "weight": 4
+  },
+  {
+   "feature": "magnetic ring alignment quality",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://www.androidauthority.com/pixel-10-magnets-3567047/",
+   "evidence": "Case and phone must agree on magnet placement; Qi2 Ready cases tested missing orientation magnet.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "kickstand + magnets rugged case",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://www.androidauthority.com/best-pixel-10-pro-xl-cases-3590067/",
+   "evidence": "Spigen Thinborne has integrated magnet array and rear kickstand; fit varies on XL.",
+   "signal": "praise",
+   "weight": 3
+  },
+  {
+   "feature": "slim magnetic stand case",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://www.androidcentral.com/accessories/cases-screen-protectors/best-google-pixel-10-pro-xl-cases",
+   "evidence": "TORRAS Magnetic Stand: magnetic ring, slim kickstand and raised edges around vulnerable parts.",
+   "signal": "praise",
+   "weight": 3
+  },
+  {
+   "feature": "thin minimalist case",
+   "category": "protection",
+   "platform": "blog_review",
+   "source_url": "https://www.androidcentral.com/tag/best-cases/page/2",
+   "evidence": "Android Central: a thin case is the way to go for minimalists, with slim options adding drop protection.",
+   "signal": "want",
+   "weight": 3
+  },
+  {
+   "feature": "leather case alternative",
+   "category": "aesthetic_personal",
+   "platform": "blog_review",
+   "source_url": "https://www.inc.com/the-wirecutter/the-best-iphone-6-case-for-most-people.html",
+   "evidence": "Wirecutter-sourced summary: Apple Leather case discontinued, Mujjo Full Leather recommended; Wallet Slayer top wallet case.",
+   "signal": "praise",
+   "weight": 3
+  },
+  {
+   "feature": "slim wallet case",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://smartish.com/blogs/news/iphone-case-reviews",
+   "evidence": "Wirecutter summary lists Smartish Wallet Slayer Vol. 1 as best wallet case; Caudabe as thinnest.",
+   "signal": "praise",
+   "weight": 3
+  }
+ ]
+}
