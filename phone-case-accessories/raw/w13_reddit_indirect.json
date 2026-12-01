@@ -1,0 +1,494 @@
+{
+ "worker": "w13",
+ "platform_scope": "Reddit via secondary sources only; no direct reddit threads surfaced. Only records marked reddit are brand blogs paraphrasing Reddit users (secondhand, brand-biased).",
+ "queries_run": [
+  "best phone case according to reddit redditors recommend wallet kickstand MagSafe",
+  "redditors phone case features they want grip lanyard card holder AirTag slot",
+  "reddit wallet case vs MagSafe wallet opinions r/iphone",
+  "Reddit users phone case kickstand built-in complaints bulky",
+  "phone lanyard crossbody trend redditors r/EDC",
+  "what reddit users want in a phone case Qi2 magnets thin rugged camera cover privacy",
+  "phone case on Reddit wish case had built-in feature unusual idea",
+  "Latercase Duo review Reddit what people say",
+  "MagSafe wallet Reddit users complain card slot too thin AirTag wallet"
+ ],
+ "records": [
+  {
+   "feature": "MagSafe magnets (strong hold)",
+   "category": "power_charging",
+   "platform": "reddit",
+   "source_url": "https://smartish.com/blogs/news/best-magsafe-wallet-reviews-smartish",
+   "evidence": "Smartish says r/MagSafe threads show weak magnet adhesion is top complaint for MagSafe wallets, especially with thicker cases; users want wallets that stay attached.",
+   "signal": "complaint",
+   "weight": 5
+  },
+  {
+   "feature": "MagSafe magnets (strong hold)",
+   "category": "power_charging",
+   "platform": "reddit",
+   "source_url": "https://smartish.com/blogs/news/magsafe-wallet-vs-iphone-case",
+   "evidence": "Smartish reports multiple Reddit users say wallets slide off during everyday carry; users want stronger magnetic retention.",
+   "signal": "complaint",
+   "weight": 4
+  },
+  {
+   "feature": "MagSafe magnets (strong hold)",
+   "category": "power_charging",
+   "platform": "reddit",
+   "source_url": "https://smartish.com/blogs/news/best-magsafe-wallet-reviews-smartish",
+   "evidence": "Reddit users reportedly cite ESR for strong hold, sometimes beating Apple's wallet, per the Smartish blog.",
+   "signal": "praise",
+   "weight": 3
+  },
+  {
+   "feature": "budget MagSafe accessories",
+   "category": "other",
+   "platform": "reddit",
+   "source_url": "https://smartish.com/blogs/news/best-magsafe-wallet-reviews-smartish",
+   "evidence": "Per Smartish, Reddit commenters describe budget Spigen options as surprisingly capable for the price.",
+   "signal": "praise",
+   "weight": 2
+  },
+  {
+   "feature": "premium wallet materials/durability",
+   "category": "aesthetic_personal",
+   "platform": "reddit",
+   "source_url": "https://smartish.com/blogs/news/magsafe-wallet-vs-iphone-case",
+   "evidence": "Smartish says multiple Reddit threads note Apple's MagSafe wallet scuffs, stains and ages poorly versus the older leather version.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "card wallet",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://smartish.com/blogs/news/magsafe-wallet-vs-iphone-case",
+   "evidence": "Built-in wallet cases feel more secure for cards because cards are part of the case, but are thicker all the time.",
+   "signal": "praise",
+   "weight": 3
+  },
+  {
+   "feature": "detachable card wallet on MagSafe case",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://torraslife.com/blogs/all/card-holder-case-vs-magsafe-wallet",
+   "evidence": "Guides suggest a MagSafe case with detachable wallet is most flexible: cards when needed, lighter phone otherwise.",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "card wallet capacity",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://www.bestbuy.com/site/reviews/apple-iphone-leather-wallet-with-magsafe-midnight/6341082?page=15",
+   "evidence": "Best Buy reviewers say Apple's MagSafe wallet holds only about three cards; capacity is the most common gripe, finger slot awkward.",
+   "signal": "complaint",
+   "weight": 4
+  },
+  {
+   "feature": "MagSafe magnets (strong hold)",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://www.bestbuy.com/site/reviews/apple-iphone-leather-wallet-with-magsafe-midnight/6341082?page=15",
+   "evidence": "Reviewers say Apple wallet falls off when pulling phone from back pocket, slides off skinny jeans.",
+   "signal": "complaint",
+   "weight": 4
+  },
+  {
+   "feature": "AirTag / Find My tracking",
+   "category": "tech_smart",
+   "platform": "reddit",
+   "source_url": "https://bgr.com/tech/iphone-magsafe-wallet-is-apples-worst-find-my-product",
+   "evidence": "A long Reddit thread reported Find My failing to connect for new MagSafe Wallet owners, mostly iPhone 13; users expect working tracking.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "AirTag / Find My tracking",
+   "category": "tech_smart",
+   "platform": "blog_review",
+   "source_url": "https://bgr.com/tech/iphone-magsafe-wallet-is-apples-worst-find-my-product",
+   "evidence": "BGR argues wallet only reports last-detached location, unlike AirTag; users want true continuous tracking in wallets.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "AirTag slot",
+   "category": "tech_smart",
+   "platform": "blog_review",
+   "source_url": "https://www.aol.com/lifestyle/condense-life-iphone-wallet-cases-193200940.html",
+   "evidence": "AOL piece notes AirTag-compatible wallet cases are a bulkier product type than slim back-of-phone wallets.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "kickstand",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://forums.macrumors.com/threads/any-good-kickstand-cases-for-6.1788035",
+   "evidence": "MacRumors user said reviews suggest a popular kickstand piece is flimsy and falls off.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "kickstand",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://leveluptalk.com/news/kickstand-cases-quality-issues-review/",
+   "evidence": "Gamer forum user: every kickstand brand for the Deck is too bulky, cheaply made, or both.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "kickstand",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://forums.macrumors.com/threads/any-good-kickstand-cases-for-6.1788035",
+   "evidence": "MacRumors user praised a kickstand case as sleek, protective and not bulky.",
+   "signal": "praise",
+   "weight": 2
+  },
+  {
+   "feature": "kickstand (low-profile)",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://leveluptalk.com/news/kickstand-cases-quality-issues-review/",
+   "evidence": "Reviewer: kickstand cases usually end up extra thick, add a bump, or look ugly; users want slimmer integrated stands.",
+   "signal": "want",
+   "weight": 3
+  },
+  {
+   "feature": "kickstand (grip comfort)",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://devtest.esrgear.com/products/iphone-12-metal-kickstand-case/feed",
+   "evidence": "ESR buyer said protruding kickstand area makes phone hard to hold comfortably.",
+   "signal": "complaint",
+   "weight": 2
+  },
+  {
+   "feature": "kickstand (S Pen compat)",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://devtest.esrgear.com/products/galaxy-s21-ultra-metal-kickstand-phone-case/feed",
+   "evidence": "Buyer said metal kickstand blocked S Pen from activating handwriting input.",
+   "signal": "complaint",
+   "weight": 1
+  },
+  {
+   "feature": "kickstand (drop protection)",
+   "category": "protection",
+   "platform": "blog_review",
+   "source_url": "https://www.alibaba.com/product-insights/do-phone-cases-with-kickstands-hurt-drop-protection.html",
+   "evidence": "Article claims stand can act as a lever in falls; OtterBox and Spigen largely avoid built-in kickstands.",
+   "signal": "complaint",
+   "weight": 2
+  },
+  {
+   "feature": "kickstand + wallet combo",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://9to5mac.com/2025/08/04/this-magsafe-wallet-has-a-kickstand-rfid-protection-and-holds-6-cards/",
+   "evidence": "Reviewers highlight MagSafe wallets combining kickstand, RFID blocking and six-card capacity.",
+   "signal": "praise",
+   "weight": 3
+  },
+  {
+   "feature": "kickstand + wallet combo",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://www.tomsguide.com/phones/the-supcase-magflip-stand-is-the-swiss-army-knife-of-magsafe-wallets-heres-why",
+   "evidence": "Tom's Guide calls SUPCASE MagFlip Stand a Swiss Army knife of MagSafe wallets (wallet plus stand).",
+   "signal": "praise",
+   "weight": 2
+  },
+  {
+   "feature": "RFID blocking",
+   "category": "health_safety",
+   "platform": "blog_review",
+   "source_url": "https://9to5mac.com/2025/08/04/this-magsafe-wallet-has-a-kickstand-rfid-protection-and-holds-6-cards/",
+   "evidence": "RFID protection listed as selling feature of kickstand wallet accessory.",
+   "signal": "praise",
+   "weight": 2
+  },
+  {
+   "feature": "grip ring",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://www.bestbuy.com/site/reviews/gear-beast-smartphone-lanyard-with-card-holder-black/6195143?page=3",
+   "evidence": "Lanyard with card holder reviewed; adjustable ring doubles as finger grip or stand.",
+   "signal": "praise",
+   "weight": 2
+  },
+  {
+   "feature": "grip ring / 360 ring holder",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://bestreviews.com/articles/phone/accessories/phones-accessories-best-multipurpose-cases",
+   "evidence": "Multipurpose case listings pitch anti-slip grip with 360-degree ring holder.",
+   "signal": "praise",
+   "weight": 2
+  },
+  {
+   "feature": "grip + stand + wallet (PopSocket-style)",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://www.bestbuy.com/site/reviews/popsockets-magsafe-kick-out-wallet-grip-adjustable-stand-for-cell-phones-navy/6668535?page=2",
+   "evidence": "PopSockets MagSafe wallet combines grip, kickstand and card storage in one accessory.",
+   "signal": "praise",
+   "weight": 2
+  },
+  {
+   "feature": "lanyard / crossbody strap",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://phoneloops.com/blogs/posts/best-crossbody-phone-lanyard-2026-buying-guide-reviews",
+   "evidence": "Seller advises crossbody wear needs 40-50 inches length; shorter works as neck strap.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "lanyard / crossbody strap",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://www.walmart.com/ip/UAG-Crossbody-Phone-Lanyard-10mm-Adjustable-Paracord-Body-Strap-for-iPhone-Cases-Civilian-Rust-Black/5065767827",
+   "evidence": "Buyer prefers phone on body rather than in purse; phone too big for pants pockets (EDC motive).",
+   "signal": "want",
+   "weight": 3
+  },
+  {
+   "feature": "lanyard / crossbody strap",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://www.rollingstone.com/product-recommendations/electronics/best-cell-phone-wallets-1067311",
+   "evidence": "Crossbody strap convenient for accessibility but too bulky for some users.",
+   "signal": "complaint",
+   "weight": 2
+  },
+  {
+   "feature": "lanyard attachment point",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://www.walmart.com/ip/Phone-Lanyard-Neck-Strap-and-Wrist-Tether-Key-Chain-Holder-Universal-for-Phone-Case-Anchor-Fit-All-Smartphones/703389646",
+   "evidence": "Lanyard listing: usable as necklace, wrist strap or clipped to belt loop, bag or zipper via case anchor.",
+   "signal": "want",
+   "weight": 2
+  },
+  {
+   "feature": "interchangeable wrist/neck strap",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://au.finance.yahoo.com/best-phone-case-lanyards-213715122.html",
+   "evidence": "Roundup praises CASETiFY Utility Strap that converts between wrist strap, neck lanyard and crossbody.",
+   "signal": "praise",
+   "weight": 2
+  },
+  {
+   "feature": "lanyard card holder",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://www.bestbuy.com/site/reviews/gear-beast-smartphone-lanyard-with-card-holder-black/6195143?page=3",
+   "evidence": "Gear Beast lanyard combines card holder with strap and ring.",
+   "signal": "praise",
+   "weight": 2
+  },
+  {
+   "feature": "card wallet (folio vs slim)",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://www.rollingstone.com/product-recommendations/electronics/best-cell-phone-wallets-1067311",
+   "evidence": "Folio cases hold more cards and cash but are bulkier; slot-style cases are slimmer with smaller capacity.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "card wallet",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://bestreviews.com/articles/phone/accessories/phones-accessories-best-multipurpose-cases",
+   "evidence": "Built-in wallet/card storage is among the most common multipurpose-case features.",
+   "signal": "praise",
+   "weight": 3
+  },
+  {
+   "feature": "Qi2 / MagSafe magnets for Android",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://9to5google.com/2026/04/02/these-galaxy-s26-ultra-cases-are-our-favorite/",
+   "evidence": "Galaxy S26 lacks built-in Qi2 magnets, so users rely on cases with magnet rings.",
+   "signal": "want",
+   "weight": 4
+  },
+  {
+   "feature": "MagSafe magnets (square accessory compat)",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://r1.community.samsung.com/t5/galaxy-s/s25-cases-and-magsafe/m-p/31478352/highlight/true",
+   "evidence": "Samsung community thread: magnets on some cases prevent square/rectangular MagSafe accessories working.",
+   "signal": "complaint",
+   "weight": 2
+  },
+  {
+   "feature": "MagSafe magnets (strong hold)",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://www.androidauthority.com/best-magnetic-phone-cases-1184634",
+   "evidence": "Guide suggests at least 1,300 g holding force for mounts and chargers.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "thin / slim profile",
+   "category": "aesthetic_personal",
+   "platform": "reddit",
+   "source_url": "https://thinborne.com/blogs/buyers-guide/latercase-iphone-duo-case-review-features-what-people-say-honest-take",
+   "evidence": "ThinBorne blog says a Reddit user picked a case because they prefer phone case thin and light.",
+   "signal": "want",
+   "weight": 3
+  },
+  {
+   "feature": "thin / slim profile",
+   "category": "aesthetic_personal",
+   "platform": "reddit",
+   "source_url": "https://thinborne.com/blogs/buyers-guide/latercase-iphone-duo-case-review-features-what-people-say-honest-take",
+   "evidence": "Blog says Reddit discussion of Latercase Duo praised feel/appearance but raised magnetic grip, fit and material questions.",
+   "signal": "praise",
+   "weight": 2
+  },
+  {
+   "feature": "minimal protection tradeoff",
+   "category": "protection",
+   "platform": "blog_review",
+   "source_url": "https://thinborne.com/blogs/buyers-guide/latercase-iphone-duo-case-review-features-what-people-say-honest-take",
+   "evidence": "Ultra-thin 0.6mm Latercase Duo reviewers note minimal impact protection; thin and rugged trade off.",
+   "signal": "complaint",
+   "weight": 2
+  },
+  {
+   "feature": "ultra-thin case",
+   "category": "aesthetic_personal",
+   "platform": "blog_review",
+   "source_url": "https://eftm.com/2024/11/ultra-thin-cases-for-your-apple-iphone-16-pro-and-your-pixel-9-pro-fold-tested-not-for-the-clumsy-butterfingers-257109",
+   "evidence": "Ultra-thin case reviewers say cases feel like they may snap when fitting; durability worry.",
+   "signal": "complaint",
+   "weight": 2
+  },
+  {
+   "feature": "camera protection (raised lip)",
+   "category": "camera",
+   "platform": "blog_review",
+   "source_url": "https://www.flipkart.com/vackuze-back-cover-redmi-a2/p/itmedaf29f8b8218",
+   "evidence": "Buyer said camera protection is very shallow; users expect better lens guarding.",
+   "signal": "complaint",
+   "weight": 2
+  },
+  {
+   "feature": "camera slide cover / privacy",
+   "category": "camera",
+   "platform": "blog_review",
+   "source_url": "https://www.flipkart.com/vackuze-back-cover-redmi-a2/p/itm3c12212b0ac81",
+   "evidence": "Listing markets slide camera cover for privacy and lens protection.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "multi-tool (SIM ejector, pen, SD reader)",
+   "category": "tools_utility",
+   "platform": "blog_review",
+   "source_url": "https://r2.community.samsung.com/t5/Galaxy-Z-Fold/Proposal-for-an-Innovative-MULTI-TOOL-FOR-ALL-Phone-Case/td-p/17384437",
+   "evidence": "Samsung community proposal: case with SIM ejector, retractable pen and SD card reader.",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "rear second screen / microSD slot",
+   "category": "tech_smart",
+   "platform": "blog_review",
+   "source_url": "https://www.androidauthority.com/selfix-case-second-screen-3624677",
+   "evidence": "Dockcase Selfix case adds 1.6-inch AMOLED rear display for selfies plus microSD slot.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "built-in wall charger plug",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://www.iclarified.com/20728/juicetank-iphone-case-features-builtin-wall-charger-video",
+   "evidence": "JuiceTank case folded in a wall plug; commenters doubted it as phone couldn't be used while plugged in.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "modular snap-on blades",
+   "category": "tools_utility",
+   "platform": "blog_review",
+   "source_url": "https://www.digitaltrends.com/phones/i-blades-smartcase-modular-phone-case/",
+   "evidence": "i-Blades SmartCase offers snap-on attachments, each a separate function.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "E Ink display / voice recorder",
+   "category": "tech_smart",
+   "platform": "blog_review",
+   "source_url": "https://www.hackster.io/news/add-e-ink-and-ai-to-your-phone-case-with-the-smartink-i-b887a51d6b2a",
+   "evidence": "REETLE SmartInk I: 4mm case with E Ink display and one-touch voice recorder.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "touch-sensitive case surface",
+   "category": "tech_smart",
+   "platform": "blog_review",
+   "source_url": "https://forums.macrumors.com/threads/apple-exploring-touch-sensitive-layers-built-into-official-iphone-cases.2471313/page-2",
+   "evidence": "Apple patent: touch-sensitive case areas triggering button actions; MacRumors users discuss.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "battery pack case",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://community.anker.com/t/anker-battery-phone-cases/4726",
+   "evidence": "Anker community thread requests Anker battery phone cases.",
+   "signal": "want",
+   "weight": 3
+  },
+  {
+   "feature": "Android case from brand (battery/charging)",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://community.anker.com/t/i-would-love-to-see-an-android-phone-case-from-anker/1584",
+   "evidence": "Community post: user would love an Android case from Anker.",
+   "signal": "want",
+   "weight": 2
+  },
+  {
+   "feature": "wallet that works on any case",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://smartish.com/blogs/news/magsafe-wallet-vs-iphone-case",
+   "evidence": "MagSafe wallet needs MagSafe-compatible case; users hit trouble on ordinary plastic cases.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "MagSafe-compatible wallet cases",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://www.popsci.com/gear/best-magsafe-cases/",
+   "evidence": "Popular Science roundup of MagSafe cases highlights magnet-ready cases for wallets and accessories.",
+   "signal": "praise",
+   "weight": 2
+  },
+  {
+   "feature": "detachable wallet + case combo",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://tidbits.com/2022/09/26/three-wallet-cases-bellroy-encased-and-smartish/",
+   "evidence": "TidBITS compares Bellroy, Encased and Smartish wallet cases.",
+   "signal": "praise",
+   "weight": 2
+  }
+ ]
+}

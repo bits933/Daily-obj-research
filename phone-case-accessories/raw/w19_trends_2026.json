@@ -1,0 +1,515 @@
+{
+ "worker": "w19",
+ "platform_scope": "news, blog reviews, brand sites, CES/MWC coverage (search snippets only, no fetches)",
+ "queries_run": [
+  "phone case trends 2026 new features",
+  "iPhone Air case battery bumper MagSafe Qi2 2026",
+  "CES 2026 phone case accessories Qi2.2 magnetic",
+  "androidcentral 2026 accessories dream batteries maximalist cases",
+  "MWC 2026 recap phone trends accessories magbak modular magnetic",
+  "Plaud NotePin MagSafe voice recorder phone case AI smart case NFC 2026",
+  "iPhone 17 case Camera Control button crossbody strap reddit",
+  "Galaxy S26 case Qi2 magnets built-in complaints",
+  "e-ink phone case display solar satellite tracker 2026",
+  "iPhone 17 Pro cooling kickstand Find My case review",
+  "iPhone Air case complaints thin case battery",
+  "iPhone 17 cases Qi2.2 magnet strength weak complaint"
+ ],
+ "records": [
+  {
+   "feature": "Built-in Qi2 magnets in case (Galaxy S26)",
+   "category": "power_charging",
+   "platform": "news",
+   "source_url": "https://9to5google.com/2026/02/28/samsung-galaxy-s26-qi2-magnets-problem/",
+   "evidence": "Samsung skipped built-in Qi2 magnets on Galaxy S26 (Feb 2026), citing thinner design; users must buy magnetic cases, driving demand for magnet cases.",
+   "signal": "want",
+   "weight": 5
+  },
+  {
+   "feature": "Built-in Qi2 magnets (phone native)",
+   "category": "power_charging",
+   "platform": "news",
+   "source_url": "https://www.androidcentral.com/phones/samsung-galaxy/if-the-samsung-galaxy-s26-doesnt-include-built-in-qi2-magnets-no-one-should-buy-it",
+   "evidence": "Android Central argued strongly that S26 should include built-in Qi2 magnets, reflecting enthusiast demand (Feb 2026).",
+   "signal": "want",
+   "weight": 4
+  },
+  {
+   "feature": "Qi2.2 25W-certified case magnets",
+   "category": "power_charging",
+   "platform": "news",
+   "source_url": "https://www.androidauthority.com/galaxy-s26-ultra-25w-wireless-charging-compatibility-issues-3650071/",
+   "evidence": "S26 Ultra 25W charging needs specific charger plus case with proprietary Qi2.2 magnets; dbrand Ghost user reported not reaching 25W (2026).",
+   "signal": "complaint",
+   "weight": 4
+  },
+  {
+   "feature": "Magnet interference warning with S Pen",
+   "category": "tools_utility",
+   "platform": "news",
+   "source_url": "https://www.notebookcheck.net/Samsung-Galaxy-S26-Ultra-issues-warning-on-MagSafe-cases.1235453.0.html",
+   "evidence": "S26 Ultra shows warning that magnetic cases may interfere with S Pen; case makers must address pen compatibility.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "Magnet adapter retrofit for non-magnetic cases",
+   "category": "power_charging",
+   "platform": "news",
+   "source_url": "https://www.notebookcheck.net/Spigen-unveils-Qi2-magnets-and-many-other-magnetic-accessories-for-Samsung-Galaxy-S26-Ultra.1235281.0.html",
+   "evidence": "Spigen announced magnet adapter adding Qi2-aligned magnets to conventional cases for Galaxy S26 Ultra (Feb 2026).",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "Samsung first-party case magnet inconsistency",
+   "category": "power_charging",
+   "platform": "news",
+   "source_url": "https://9to5google.com/2026/02/28/samsung-galaxy-s26-qi2-magnets-problem/",
+   "evidence": "Reports note Samsung's own case lineup mixes magnetic and non-magnetic models; reviewers criticized pricey Samsung cases.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "Magnetic charging support as near-essential",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://www.consumerreports.org/electronics-computers/cell-phones/best-phone-cases-for-samsung-galaxy-s26-plus-and-s26-ultra-a6658685525/",
+   "evidence": "Consumer Reports S26 case testing highlights wireless magnetic charging support as near-essential feature (2026).",
+   "signal": "want",
+   "weight": 4
+  },
+  {
+   "feature": "Weak MagSafe magnet hold in rugged case",
+   "category": "power_charging",
+   "platform": "forum",
+   "source_url": "https://discussions.apple.com/thread/256318969",
+   "evidence": "Apple Support user: iPhone 17 Pro with Beats rugged case, wallet slid easily; magnet strength poor.",
+   "signal": "complaint",
+   "weight": 4
+  },
+  {
+   "feature": "Embedded magnet ring quality / strength",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://www.twelvesouth.com/blogs/twelve-south-blog/why-some-iphone-cases-aren-t-magsafe-compatible",
+   "evidence": "Twelve South: cases without internal magnetic ring give weak or no connection; not all MagSafe-compatible equals same strength.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "Strong magnets without bulk",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://torraslife.com/blogs/phone-accessory-guide/magsafe-phone-case-magnet-strength-charging-stand",
+   "evidence": "Torras notes cases chasing maximum magnet strength add bulk and hit an efficiency cliff for charging.",
+   "signal": "complaint",
+   "weight": 2
+  },
+  {
+   "feature": "MagSafe future uncertainty",
+   "category": "power_charging",
+   "platform": "news",
+   "source_url": "https://www.macrumors.com/2026/04/29/apple-questioning-iphone-magsafe/",
+   "evidence": "MacRumors Apr 2026 headline: Apple reportedly questioning whether iPhone should drop MagSafe; only headline seen.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "Modular magnetic accessory ecosystem (Tecno concept)",
+   "category": "other",
+   "platform": "news",
+   "source_url": "https://magbak.com/blogs/magbak-blog/mwc-2026-recap-5-phone-trends-that-will-change-your-accessories-this-year",
+   "evidence": "MWC 2026: Tecno modular phone concept, 4.9mm base, magnetic interconnect with alignment zones and pogo pins for lens, power bank modules.",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "Modular magnetic hold with slim profile",
+   "category": "stand_mount",
+   "platform": "brand_site",
+   "source_url": "https://magbak.com/blogs/magbak-blog/mwc-2026-recap-5-phone-trends-that-will-change-your-accessories-this-year",
+   "evidence": "MagBak MWC 2026 recap frames modular magnetics as full hold strength when needed yet slim profile otherwise (vendor claim).",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "Camera Control button passthrough",
+   "category": "camera",
+   "platform": "brand_site",
+   "source_url": "https://www.bestbuy.com/product/beats-iphone-17-kickstand-case-with-magsafe-and-camera-control-bedrock-blue/JJGCQLW79J/sku/6596195",
+   "evidence": "Beats iPhone 17 kickstand case uses conductive layer to relay finger movements to Camera Control; now expected spec.",
+   "signal": "praise",
+   "weight": 4
+  },
+  {
+   "feature": "Camera Control opening/compatibility",
+   "category": "camera",
+   "platform": "brand_site",
+   "source_url": "https://www.walmart.ca/en/ip/OtterBox-Symmetry-Cactus-Leather-MagSafe-Case-w-Camera-Control-Noir-Ash-Black-for-iPhone-17/756THSDBEG1W",
+   "evidence": "OtterBox Symmetry for iPhone 17 advertises precision opening for Camera Control interaction.",
+   "signal": "praise",
+   "weight": 3
+  },
+  {
+   "feature": "Camera Control fit across 17 sizes",
+   "category": "camera",
+   "platform": "blog_review",
+   "source_url": "https://smartish.com/blogs/news/iphone-17-crossbody-case",
+   "evidence": "Guide warns wrong-size case misaligns camera cutouts and blocks Camera Control access on 17 Pro Max.",
+   "signal": "complaint",
+   "weight": 2
+  },
+  {
+   "feature": "Magnetic crossbody strap",
+   "category": "grip_carry",
+   "platform": "news",
+   "source_url": "https://www.macrumors.com/2025/09/09/iphone-17-pro-cases/",
+   "evidence": "Apple launched magnetic Crossbody Strap with TechWoven and Silicone cases for iPhone 17 Pro (Sep 2025).",
+   "signal": "praise",
+   "weight": 4
+  },
+  {
+   "feature": "Crossbody strap cases (third-party, cheaper)",
+   "category": "grip_carry",
+   "platform": "news",
+   "source_url": "https://appleinsider.com/articles/25/11/25/mageasys-crossbody-cases-offer-excellent-utility-and-better-prices-than-apples-alternatives",
+   "evidence": "AppleInsider Nov 2025: Mageasy Roam M and Odyssey Strap M offer crossbody support at better prices than Apple.",
+   "signal": "praise",
+   "weight": 3
+  },
+  {
+   "feature": "Hands-free crossbody case guide",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://smartish.com/blogs/news/iphone-17-crossbody-case",
+   "evidence": "Smartish 2026 guide promotes iPhone 17 crossbody cases for hands-free carry, reflecting growing interest.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "Adjustable crossbody strap accessory",
+   "category": "grip_carry",
+   "platform": "brand_site",
+   "source_url": "https://www.shopmoment.com/products/moment-mobile-adjustable-crossbody-strap",
+   "evidence": "Moment sells adjustable mobile crossbody strap, showing brand ecosystem expansion into straps.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "iPhone Air case with MagSafe 0.9mm",
+   "category": "protection",
+   "platform": "brand_site",
+   "source_url": "https://www.verizon.com/products/apple-case-with-magsafe-for-iphone-air",
+   "evidence": "Apple iPhone Air case with MagSafe: ~0.9mm back panel, polycarbonate frame, works with Qi2.2 chargers, about $49.",
+   "signal": "praise",
+   "weight": 3
+  },
+  {
+   "feature": "Ultra-slim protective case for iPhone Air",
+   "category": "protection",
+   "platform": "blog_review",
+   "source_url": "https://www.tomsguide.com/phones/iphones/best-iphone-air-cases",
+   "evidence": "Tom's Guide describes Totallee Scarf as world's thinnest case; thin cases trade drop protection for slimness.",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "iPhone Air bumper slippery / debris",
+   "category": "protection",
+   "platform": "blog_review",
+   "source_url": "https://thinborne.com/blogs/buyers-guide/apple-iphone-air-cases-review-are-they-worth-your-40",
+   "evidence": "Vendor guide: Apple Air bumper feels slippery, debris can trap and scratch rails, not meant for heavy drops.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "Bumper as middle ground vs caseless",
+   "category": "protection",
+   "platform": "blog_review",
+   "source_url": "https://thinborne.com/blogs/buyers-guide/apple-iphone-air-cases-review-are-they-worth-your-40",
+   "evidence": "Users describe Apple Air bumper as good middle ground between caseless and traditional case (vendor summary).",
+   "signal": "praise",
+   "weight": 2
+  },
+  {
+   "feature": "Air design concern amplified by accessories",
+   "category": "protection",
+   "platform": "news",
+   "source_url": "https://www.tomsguide.com/phones/iphones/i-have-serious-concerns-about-the-iphone-airs-design-and-these-accessories-are-only-making-that-worse",
+   "evidence": "Tom's Guide raised concerns about iPhone Air design and that accessories compound issues; details not seen.",
+   "signal": "complaint",
+   "weight": 3
+  },
+  {
+   "feature": "iPhone Air MagSafe Battery (case-compatible)",
+   "category": "power_charging",
+   "platform": "brand_site",
+   "source_url": "https://apple.com/shop/product/mgpg4am/a/iphone-air-magsafe-battery",
+   "evidence": "Apple iPhone Air MagSafe Battery, 12W, attaches directly or through MagSafe case, about $129.99; answers small Air battery.",
+   "signal": "praise",
+   "weight": 4
+  },
+  {
+   "feature": "Extra battery for thin phones",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://thinborne.com/blogs/buyers-guide/bare-naked-case-for-iphone-air-review-thinnest-case",
+   "evidence": "Review notes iPhone Air small 2800mAh battery may leave power users wanting more.",
+   "signal": "want",
+   "weight": 3
+  },
+  {
+   "feature": "Magnetic power bank with second ring for accessories",
+   "category": "power_charging",
+   "platform": "news",
+   "source_url": "https://www.macrumors.com/2026/01/04/ces-2026-belkin-announces-magnetic-ring-power-bank/",
+   "evidence": "CES 2026 Belkin 10K power bank, 25W Qi2.2, second magnetic ring keeps wallet or grip attached while charging, $99.99.",
+   "signal": "praise",
+   "weight": 3
+  },
+  {
+   "feature": "25W Qi2.2 faster magnetic charging",
+   "category": "power_charging",
+   "platform": "ces",
+   "source_url": "https://blog.bestbuy.ca/ces-2026/faster-25w-qi2-charging-takes-over-ces-2026",
+   "evidence": "Best Buy Canada: faster 25W Qi2 charging dominated CES 2026 accessory announcements.",
+   "signal": "praise",
+   "weight": 4
+  },
+  {
+   "feature": "Slim magnetic power bank (ESR MagSlim, UGREEN MagFlow)",
+   "category": "power_charging",
+   "platform": "ces",
+   "source_url": "https://www.techradar.com/phones/phone-accessories/5-best-phone-accessories-of-ces-2026-from-the-practical-to-the-weird",
+   "evidence": "CES 2026: UGREEN MagFlow uses 16 magnets to grip phone or case; ESR MagSlim 25W magnetic bank, shipping later.",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "Magnetic wallet with Find My",
+   "category": "tech_smart",
+   "platform": "ces",
+   "source_url": "https://www.techradar.com/phones/phone-accessories/5-best-phone-accessories-of-ces-2026-from-the-practical-to-the-weird",
+   "evidence": "CES 2026: Moft Snap-On stand and wallet updated with Find My support; Scosche FoundIT RFID magnetic wallet.",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "Built-in Find My tracking case/wallet",
+   "category": "tech_smart",
+   "platform": "ces",
+   "source_url": "https://www.macworld.com/article/3024250/ces-2026-the-best-mac-and-iphone-accessories-apple-fans-need-to-see.html",
+   "evidence": "CES 2026 roundups show Find My integrated into magnetic accessories rather than cases; no case-native tracker found.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "Magnetic MagSafe voice recorder card",
+   "category": "tools_utility",
+   "platform": "brand_site",
+   "source_url": "https://www.plaud.ai/es/pages/plaud-note-free-magnetic-case",
+   "evidence": "Plaud Note AI recorder attaches via MagSafe case/ring to iPhone, records calls; Plaud bundles magnetic case offer.",
+   "signal": "praise",
+   "weight": 4
+  },
+  {
+   "feature": "Magnetic ring for non-magnetic phones (recorder)",
+   "category": "tools_utility",
+   "platform": "blog_review",
+   "source_url": "https://www.pcworld.com/article/3168220/plaud-note-pro-review.html",
+   "evidence": "PCWorld: Plaud Note Pro uses small magnetic ring on cases for phones without magnetic backs.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "Magnetic wearable AI recorder (NotePin S)",
+   "category": "tools_utility",
+   "platform": "news",
+   "source_url": "https://www.gizmodo.jp/2026/03/plaudnotepins-release.html",
+   "evidence": "Plaud NotePin S announced around CES 2026, on sale Mar 23 2026 in Japan, magnetic back with four wear options.",
+   "signal": "praise",
+   "weight": 3
+  },
+  {
+   "feature": "E-ink back display with AI and voice recording",
+   "category": "tech_smart",
+   "platform": "news",
+   "source_url": "https://www.cnx-software.com/2025/12/18/reetle-smartink-i-an-ai-powered-e-ink-phone-case-with-voice-recording/",
+   "evidence": "Reetle SmartInk I: case with touch 3.97in E-Ink screen, AI features, voice recording; crowdfunded, shipping ~Feb 2026.",
+   "signal": "idea",
+   "weight": 4
+  },
+  {
+   "feature": "E-ink case with passive NFC",
+   "category": "tech_smart",
+   "platform": "news",
+   "source_url": "https://www.notebookcheck.net/Ugreen-launches-affordable-e-ink-phone-case-with-3-7-inch-six-color-screen-and-passive-NFC.1414234.0.html",
+   "evidence": "Ugreen launched E-Ink phone case with 3.7in six-color screen and passive NFC (late 2026), about $41 in China.",
+   "signal": "idea",
+   "weight": 4
+  },
+  {
+   "feature": "Customizable e-ink back panel",
+   "category": "aesthetic_personal",
+   "platform": "news",
+   "source_url": "https://www.notebookcheck.net/Xtrem-Instant-Custom-Case-E-Ink-smartphone-case-displays-images-without-continuous-power.1345292.0.html",
+   "evidence": "Xtrem Instant Custom Case: round 4in four-color E-Ink panel shows images without continuous power (reported July 2026).",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "E-ink in accessories wildcard",
+   "category": "tech_smart",
+   "platform": "news",
+   "source_url": "https://www.androidcentral.com/accessories/accessories-2026-what-we-expect-want-to-see",
+   "evidence": "Android Central 2026 predictions list E Ink in unexpected accessories as a wildcard.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "Solar-assisted phone case",
+   "category": "power_charging",
+   "platform": "news",
+   "source_url": "https://www.digitaltrends.com/mobile/smartphone-e-ink-covers/",
+   "evidence": "Infinix showed solar phone case concept at MWC 2025, perovskite cells about 2W, extends but cannot fully charge.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "Solid-state batteries in power accessories",
+   "category": "power_charging",
+   "platform": "news",
+   "source_url": "https://www.androidcentral.com/accessories/accessories-2026-what-we-expect-want-to-see",
+   "evidence": "Android Central predicts solid-state batteries in accessories in 2026 and safer high-capacity power banks easier for air travel.",
+   "signal": "want",
+   "weight": 3
+  },
+  {
+   "feature": "Breakout new case brand",
+   "category": "other",
+   "platform": "news",
+   "source_url": "https://www.androidcentral.com/accessories/accessories-2026-what-we-expect-want-to-see",
+   "evidence": "Android Central columnist speculated a new phone case brand could break out and dominate market in 2026.",
+   "signal": "idea",
+   "weight": 1
+  },
+  {
+   "feature": "Cooling case for gaming",
+   "category": "tools_utility",
+   "platform": "news",
+   "source_url": "https://www.androidcentral.com/accessories/accessories-2026-what-we-expect-want-to-see",
+   "evidence": "Trend roundup mentions Razer case that keeps device cool during intensive mobile gaming; cooling a niche function.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "Cooling tech / temperature sensor case",
+   "category": "tools_utility",
+   "platform": "blog_review",
+   "source_url": "https://macworld.com/article/2902122/best-iphone-17-cases.html",
+   "evidence": "Macworld best iPhone 17 cases lists Aulumu Slim case with cooling tech and temperature sensor as pros.",
+   "signal": "praise",
+   "weight": 2
+  },
+  {
+   "feature": "Integrated kickstand with MagSafe strength",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://www.izreview.com/best-iphone-cases/",
+   "evidence": "Izreview 2026 names ESR Stash Stand top pick: hands-free kickstand keeping MagSafe strength; Tom's Guide praises Torras Ostand Q3.",
+   "signal": "praise",
+   "weight": 4
+  },
+  {
+   "feature": "Built-in adjustable stand with camera ring (S26)",
+   "category": "stand_mount",
+   "platform": "news",
+   "source_url": "https://www.trendhunter.com/trends/samsung-galaxy-s26-series",
+   "evidence": "CASETiFY Galaxy S26 magnetic case with raised camera ring, adjustable built-in stand, 6.6ft drop protection.",
+   "signal": "praise",
+   "weight": 3
+  },
+  {
+   "feature": "Grip-integrated cases",
+   "category": "grip_carry",
+   "platform": "news",
+   "source_url": "https://www.trendhunter.com/trends/otter-pop",
+   "evidence": "Trendhunter lists grip-integrated phone cases (OtterBox Pop) as a trend.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "Snap-on utility attachments",
+   "category": "other",
+   "platform": "news",
+   "source_url": "https://www.trendhunter.com/protrends/snap-utility",
+   "evidence": "Trendhunter trend cluster on snap-on utility accessories reflects modular magnetic add-ons.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "Open clasp modular case system (LinKOO)",
+   "category": "other",
+   "platform": "news",
+   "source_url": "https://www.trendhunter.com/trends/open-clasp-system",
+   "evidence": "CASEKOO LinKOO claims first open clasp system for modular case and accessories.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "Beats audio-branded cases",
+   "category": "audio",
+   "platform": "news",
+   "source_url": "https://www.trendhunter.com/trends/beats-iphone-17-cases",
+   "evidence": "Beats iPhone 17 cases add MagSafe and Camera Control, fashion-audio brand entering cases.",
+   "signal": "praise",
+   "weight": 2
+  },
+  {
+   "feature": "App-changeable case design (Tsmart)",
+   "category": "aesthetic_personal",
+   "platform": "news",
+   "source_url": "https://www.trendhunter.com/trends/tsmart",
+   "evidence": "Tsmart case changes its design digitally via app without replacing case.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "Patina leather / aging materials",
+   "category": "aesthetic_personal",
+   "platform": "news",
+   "source_url": "https://www.trendhunter.com/trends/nomad-rugged-folio-case",
+   "evidence": "Nomad rugged folio leather develops patina with use; tactile aging materials trending.",
+   "signal": "praise",
+   "weight": 2
+  },
+  {
+   "feature": "Tactile self-expression design trends",
+   "category": "aesthetic_personal",
+   "platform": "blog_review",
+   "source_url": "https://techtrends.tech/?p=17057",
+   "evidence": "Spring 2026 trend report ties case designs to self-expression, tactile design, pastel and floral.",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "Compostable/biodegradable materials",
+   "category": "other",
+   "platform": "brand_site",
+   "source_url": "https://www.azbigmedia.com/lifestyle/trendy-phone-case-brands-in-2026-style-first-design-with-everyday-durability",
+   "evidence": "2026 brand roundups emphasize compostable or biodegradable case materials, style plus durability.",
+   "signal": "want",
+   "weight": 2
+  },
+  {
+   "feature": "Fashion collabs (CASETiFY Pokemon)",
+   "category": "aesthetic_personal",
+   "platform": "news",
+   "source_url": "https://www.trendhunter.com/trends/casetify-pokmon",
+   "evidence": "Trendhunter: customizable anime and Pokemon collaboration cases continue as personalization driver.",
+   "signal": "praise",
+   "weight": 1
+  }
+ ]
+}

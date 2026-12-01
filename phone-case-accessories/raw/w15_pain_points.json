@@ -1,0 +1,968 @@
+{
+ "worker": "w15",
+ "platform_scope": "forums (Apple/MacRumors/Android Central/Samsung), retailer reviews (Best Buy, Staples), tech blogs; no direct Reddit; based on search snippets only",
+ "queries_run": [
+  "wallet phone case problems cards demagnetized bulky complaints",
+  "magsafe wallet falls off complaint weak magnets case",
+  "kickstand phone case broke complaint",
+  "popsocket wireless charging problem why I stopped using",
+  "built-in screen protector phone case bubbles peeling complaint",
+  "phone case lanyard strap snapped phone fell complaint",
+  "battery case overheating bulky complaints reviews",
+  "flip folio case annoying reasons I stopped using camera slide cover problems",
+  "worst phone case features annoyances list reddit",
+  "magsafe case magnets too strong or weak mount car wallet stack problems"
+ ],
+ "records": [
+  {
+   "feature": "card wallet",
+   "category": "storage",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/wallet-cases.2349226/",
+   "evidence": "Forum consensus: wallet cases make already-bulky phones too bulky and make checking notifications inconvenient.",
+   "signal": "complaint",
+   "weight": 5,
+   "pain": "bulk"
+  },
+  {
+   "feature": "card wallet",
+   "category": "storage",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/wallet-cases.2349226/",
+   "evidence": "Wants card storage without added thickness.",
+   "signal": "want",
+   "weight": 5,
+   "pain": "bulk"
+  },
+  {
+   "feature": "card wallet",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://www.joybuy.de/blog/wallet-case-guide-avoid-pitfalls/GtkKtK7R",
+   "evidence": "Folio cases with a few cards and cash get uncomfortable to hold and no longer fit standard mounts.",
+   "signal": "complaint",
+   "weight": 4,
+   "pain": "bulk; won't fit mounts"
+  },
+  {
+   "feature": "card wallet",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://www.joybuy.de/blog/wallet-case-guide-avoid-pitfalls/GtkKtK7R",
+   "evidence": "Wants wallet case that still fits standard mounts and docks.",
+   "signal": "want",
+   "weight": 4,
+   "pain": "bulk; won't fit mounts"
+  },
+  {
+   "feature": "card wallet",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://www.joybuy.de/blog/wallet-case-guide-avoid-pitfalls/GtkKtK7R",
+   "evidence": "Most wallet cases only hold 3-4 cards.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "low capacity"
+  },
+  {
+   "feature": "card wallet",
+   "category": "storage",
+   "platform": "forum",
+   "source_url": "https://discussions.apple.com/thread/1320405",
+   "evidence": "One user reported cards stopped working after being stored in wallet case; another saw no issue after months.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "demagnetizes cards"
+  },
+  {
+   "feature": "card wallet",
+   "category": "storage",
+   "platform": "retail",
+   "source_url": "https://scooch.com/blogs/all/wallet-cases-damage-credit-cards",
+   "evidence": "Retailer discussion of whether wallet cases damage cards; hotel keys and transit cards seen as at-risk.",
+   "signal": "complaint",
+   "weight": 2,
+   "pain": "demagnetizes cards"
+  },
+  {
+   "feature": "card wallet",
+   "category": "storage",
+   "platform": "retail",
+   "source_url": "https://www.staples.com/ptd/review/24575371",
+   "evidence": "Reviewer found it hard to get cards out of the case slots.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "hard to remove cards"
+  },
+  {
+   "feature": "card wallet",
+   "category": "storage",
+   "platform": "retail",
+   "source_url": "https://www.staples.com/ptd/review/24575371",
+   "evidence": "Wants easy one-handed card access.",
+   "signal": "want",
+   "weight": 3,
+   "pain": "hard to remove cards"
+  },
+  {
+   "feature": "card wallet",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://www.joybuy.de/blog/wallet-case-guide-avoid-pitfalls/GtkKtK7R",
+   "evidence": "Embossed cards may create uneven pressure and stretch slots faster (retailer claim, low confidence).",
+   "signal": "complaint",
+   "weight": 1,
+   "pain": "slots stretch"
+  },
+  {
+   "feature": "card wallet",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://www.joybuy.de/blog/wallet-case-guide-avoid-pitfalls/GtkKtK7R",
+   "evidence": "Cards or metal between phone and charger block or impair wireless charging.",
+   "signal": "complaint",
+   "weight": 4,
+   "pain": "blocks wireless charging"
+  },
+  {
+   "feature": "card wallet",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://www.joybuy.de/blog/wallet-case-guide-avoid-pitfalls/GtkKtK7R",
+   "evidence": "Wants wallet case that charges wirelessly with cards in place.",
+   "signal": "want",
+   "weight": 4,
+   "pain": "blocks wireless charging"
+  },
+  {
+   "feature": "card wallet",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://scooch.com/blogs/all/wallet-cases-damage-credit-cards",
+   "evidence": "Advice to remove hotel key and transit cards before wireless charging because of strong field.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "must remove cards to charge"
+  },
+  {
+   "feature": "card wallet",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://www.joybuy.de/blog/wallet-case-guide-avoid-pitfalls/GtkKtK7R",
+   "evidence": "Metal wallets rub on case leaving micro-scratches and polish marks.",
+   "signal": "complaint",
+   "weight": 1,
+   "pain": "scratches"
+  },
+  {
+   "feature": "card wallet",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://smartish.com/blogs/news/magsafe-wallet-rfid-blocking-guide",
+   "evidence": "RFID-blocking claims on MagSafe wallets needed testing, signalling user uncertainty about security.",
+   "signal": "complaint",
+   "weight": 2,
+   "pain": "unclear RFID protection"
+  },
+  {
+   "feature": "card wallet",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://smartish.com/blogs/news/magsafe-wallet-rfid-blocking-guide",
+   "evidence": "Wants verified RFID/NFC protection without removing cards.",
+   "signal": "want",
+   "weight": 2,
+   "pain": "unclear RFID protection"
+  },
+  {
+   "feature": "card wallet",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://upgradedpoints.com/travel/wallet-slayer-vol-2-review/",
+   "evidence": "Wallet-replacement reviews highlight limits of fitting cards and cash in a phone-attached wallet.",
+   "signal": "complaint",
+   "weight": 2,
+   "pain": "limited capacity"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://www.macrumors.com/2020/11/02/hands-on-apple-leather-wallet-magsafe/",
+   "evidence": "Reviewer disliked the MagSafe wallet's weak magnetic connection.",
+   "signal": "complaint",
+   "weight": 4,
+   "pain": "weak magnets"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://www.macrumors.com/2020/11/02/hands-on-apple-leather-wallet-magsafe/",
+   "evidence": "Wants wallet magnets that stay firmly attached.",
+   "signal": "want",
+   "weight": 4,
+   "pain": "weak magnets"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://9to5mac.com/2020/10/20/first-look-iphone-magsafe-leather-wallet-concerns/",
+   "evidence": "Wallet magnet notably weaker than the charger; magnets may be shielded to protect cards.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "weak magnets"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/magsafe-wallets-not-secure-with-new-iphone-14-pro.2360038/page-2",
+   "evidence": "Users say wallet slides off in tight pockets or pops off when tapped.",
+   "signal": "complaint",
+   "weight": 4,
+   "pain": "wallet falls off"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://discussions-cn-prz.apple.com/thread/256199630",
+   "evidence": "Thread: MagSafe wallet keeps slipping off the iPhone.",
+   "signal": "complaint",
+   "weight": 4,
+   "pain": "wallet falls off"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://discussions.apple.com/thread/256318969",
+   "evidence": "Weak MagSafe magnet on iPhone 17 Pro with rugged case plus FineWoven wallet.",
+   "signal": "complaint",
+   "weight": 4,
+   "pain": "weak magnets through case"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://discussions.apple.com/thread/256318969",
+   "evidence": "Wants rugged cases whose magnets hold wallets and mounts securely.",
+   "signal": "want",
+   "weight": 4,
+   "pain": "weak magnets through case"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://9to5mac.com/2026/03/16/apple-finewoven-wallet/?extended-comments=1",
+   "evidence": "Alternatives like ESR Geo have much stronger magnets than Apple's FineWoven Wallet.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "weak magnets"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/magsafe-magnet-weak-on-my-iphone-14-pro.2363966",
+   "evidence": "Owner reports weak MagSafe magnet on iPhone 14 Pro.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "weak magnets"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://discussions-kr-prz.apple.com/thread/256041508",
+   "evidence": "Phone slides down on MagSafe car mount; user seeks fix.",
+   "signal": "complaint",
+   "weight": 4,
+   "pain": "slides in car mount"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://torraslife.com/en-th/blogs/all/is-the-iphone-16-case-compatible-with-magsafe-accessories",
+   "evidence": "Strong magnets resist pull but not shear when hitting potholes or exits (retailer claim).",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "slides in car mount"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://discussions.apple.com/thread/251914502",
+   "evidence": "User added thin magnet between case and phone to hold car mount, which interfered with MagSafe charger.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "aftermarket magnet breaks charging"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://discussions.apple.com/thread/254275692",
+   "evidence": "Users ask how to use magnetic car mounts with cases; non-magnetic cases need workarounds.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "non-magnet case incompatibility"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/magsafe-with-non-magsafe-case.2279040",
+   "evidence": "Non-MagSafe cases reduce magnet hold; users look for ways to keep MagSafe working.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "non-magnet case incompatibility"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://gorillacasestore.com/en-de/blogs/news/magsafe-magnet-strength-explained-gauss-n52-and-why-some-cases-slip",
+   "evidence": "Holding phone plus wallet or car mount needs roughly 1000-1500 g pull; many cases slip below that.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "inconsistent magnet strength"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://gorillacasestore.com/en-de/blogs/news/magsafe-magnet-strength-explained-gauss-n52-and-why-some-cases-slip",
+   "evidence": "Very strong case magnets make the phone harder to pull off a charger.",
+   "signal": "complaint",
+   "weight": 2,
+   "pain": "magnets too strong"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "tech_smart",
+   "platform": "blog_review",
+   "source_url": "https://smartish.com/blogs/news/iphone-magsafe-strength-smartish-guide",
+   "evidence": "Overly strong case magnets can trigger false S Pen warnings on some Galaxy phones.",
+   "signal": "complaint",
+   "weight": 2,
+   "pain": "magnet interferes with pen"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://smartish.com/blogs/news/iphone-magsafe-strength-smartish-guide",
+   "evidence": "Car mount losing grip in normal driving signals too-low magnetic strength.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "slides in car mount"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://discussions.apple.com/thread/255319994",
+   "evidence": "Thread on MagSafe combined with PopSockets shows conflict between grip and magnet use.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "grip blocks magnets"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "power_charging",
+   "platform": "forum",
+   "source_url": "https://www.belkin.com/uk/support-article/?articleNum=338040",
+   "evidence": "Vendor troubleshooting for wallet or accessory not connecting; trapped cards or objects cause failure.",
+   "signal": "complaint",
+   "weight": 2,
+   "pain": "accessory won't seat"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://www.tomsguide.com/news/iphone-12-magsafe-has-some-big-drawbacks-what-you-need-to-know",
+   "evidence": "Early MagSafe coverage listed drawbacks incl. accessory limitations and need for MagSafe-compatible cases.",
+   "signal": "complaint",
+   "weight": 2,
+   "pain": "needs compatible case"
+  },
+  {
+   "feature": "MagSafe magnets",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://creativebloq.com/news/iphone-magsafe-wallet-fail",
+   "evidence": "Apple's MagSafe wallet criticised as a design blunder over attachment and practicality.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "wallet design flaws"
+  },
+  {
+   "feature": "kickstand",
+   "category": "stand_mount",
+   "platform": "retail",
+   "source_url": "https://www.staples.com/ptd/review/IM1HJ1297",
+   "evidence": "Reviewer: case kickstand broke on day 2.",
+   "signal": "complaint",
+   "weight": 5,
+   "pain": "breaks"
+  },
+  {
+   "feature": "kickstand",
+   "category": "stand_mount",
+   "platform": "retail",
+   "source_url": "https://www.staples.com/ptd/review/IM1HJ1297",
+   "evidence": "Wants kickstand durable enough for daily use.",
+   "signal": "want",
+   "weight": 5,
+   "pain": "breaks"
+  },
+  {
+   "feature": "kickstand",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://leveluptalk.com/news/kickstand-cases-quality-issues-review/",
+   "evidence": "Article reviewing quality issues across kickstand cases.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "breaks"
+  },
+  {
+   "feature": "kickstand",
+   "category": "stand_mount",
+   "platform": "retail",
+   "source_url": "https://www.bestbuy.com/site/reviews/saharacase-military-kickstand-series-case-for-motorola-moto-g-pure-g-power-2022-and-g-play-2023-red/6491429?page=2",
+   "evidence": "Reviews cite thin plastic kickstand as weak point.",
+   "signal": "complaint",
+   "weight": 4,
+   "pain": "thin plastic breaks"
+  },
+  {
+   "feature": "kickstand",
+   "category": "stand_mount",
+   "platform": "retail",
+   "source_url": "https://www.bestbuy.com/site/reviews/saharacase-military-kickstand-series-case-for-motorola-moto-g-pure-g-power-2022-and-g-play-2023-red/6491429?page=2",
+   "evidence": "Wishes kickstand were metal instead of plastic.",
+   "signal": "want",
+   "weight": 4,
+   "pain": "thin plastic breaks"
+  },
+  {
+   "feature": "kickstand",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://forum.earlybird.club/goto/post?id=1989907",
+   "evidence": "Forum post about kickstand case failure/quality.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "breaks"
+  },
+  {
+   "feature": "kickstand",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://forums.imore.com/threads/zerochroma-case-company-wont-replace-defective-case-stop-responding-when-asked.325072/",
+   "evidence": "Buyer of kickstand case says defective case not replaced and company stopped responding.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "no warranty support"
+  },
+  {
+   "feature": "kickstand",
+   "category": "protection",
+   "platform": "retail",
+   "source_url": "https://www.trustpilot.com/review/supcase.com",
+   "evidence": "SUPCASE reviews: plastic frame corner broke within a month; others praised replacement.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "breaks; support varies"
+  },
+  {
+   "feature": "kickstand",
+   "category": "aesthetic_personal",
+   "platform": "complaint_site",
+   "source_url": "https://www.sikayetvar.com/en/apple-store-us/beats-kickstand-case-started-peeling-after-just-three-months",
+   "evidence": "Beats kickstand case began peeling after three months.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "peeling finish"
+  },
+  {
+   "feature": "kickstand",
+   "category": "aesthetic_personal",
+   "platform": "forum",
+   "source_url": "https://r1.community.samsung.com/t5/galaxy-s/don-t-buy-the-kindsuit-case-for-the-s25-ultra-the-quality-is/td-p/31906401",
+   "evidence": "Samsung community post warns against a case on S25 Ultra over poor quality.",
+   "signal": "complaint",
+   "weight": 2,
+   "pain": "poor build quality"
+  },
+  {
+   "feature": "grip / PopSocket",
+   "category": "grip_carry",
+   "platform": "forum",
+   "source_url": "https://discussions.apple.com/thread/8101500",
+   "evidence": "Users ask how to wirelessly charge with a PopSocket; it prevents charging alignment.",
+   "signal": "complaint",
+   "weight": 4,
+   "pain": "blocks wireless charging"
+  },
+  {
+   "feature": "grip / PopSocket",
+   "category": "grip_carry",
+   "platform": "forum",
+   "source_url": "https://discussions.apple.com/thread/8101500",
+   "evidence": "Wants grip that does not stop wireless charging.",
+   "signal": "want",
+   "weight": 4,
+   "pain": "blocks wireless charging"
+  },
+  {
+   "feature": "grip / PopSocket",
+   "category": "power_charging",
+   "platform": "forum",
+   "source_url": "https://forums.androidcentral.com/threads/how-to-wirelessly-charge-with-popsocket.1040855",
+   "evidence": "User wants to leave case and PopSocket on while wirelessly charging; PopPower charger failed for one poster.",
+   "signal": "complaint",
+   "weight": 4,
+   "pain": "blocks wireless charging"
+  },
+  {
+   "feature": "grip / PopSocket",
+   "category": "power_charging",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/popsockets-and-wireless-charging.2072028",
+   "evidence": "Thread on PopSockets and wireless charging; suggests placing grip high on back as workaround.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "blocks wireless charging"
+  },
+  {
+   "feature": "grip / PopSocket",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://www.alibaba.com/product-insights/do-pop-sockets-interfere-with-wireless-charging-compatibility-issues.html",
+   "evidence": "Thicker wallet-type PopSocket models more likely to disrupt charging; low-quality source.",
+   "signal": "complaint",
+   "weight": 2,
+   "pain": "bulk; blocks charging"
+  },
+  {
+   "feature": "grip / PopSocket",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://discussions.apple.com/thread/255319994",
+   "evidence": "Pop grips conflict with MagSafe accessories sitting on back.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "blocks magnets"
+  },
+  {
+   "feature": "grip / PopSocket",
+   "category": "stand_mount",
+   "platform": "forum",
+   "source_url": "https://discussions.apple.com/thread/255319994",
+   "evidence": "Wants grip that coexists with MagSafe.",
+   "signal": "want",
+   "weight": 3,
+   "pain": "blocks magnets"
+  },
+  {
+   "feature": "grip / PopSocket",
+   "category": "grip_carry",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/would-wireless-charging-still-work-with-a-case-or-popsocket.2067047/page-2",
+   "evidence": "Users doubt wireless charging works through case plus PopSocket.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "blocks wireless charging"
+  },
+  {
+   "feature": "built-in screen protector",
+   "category": "protection",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/lifeproof-fre-iphone-11-iphone-11-pro-max.2209466/page-2",
+   "evidence": "Lifeproof Fre built-in protector always had issues; user fixed bubbles with baby powder.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "bubbles"
+  },
+  {
+   "feature": "built-in screen protector",
+   "category": "protection",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/lifeproof-fre-iphone-11-iphone-11-pro-max.2209466/page-2",
+   "evidence": "Wants built-in protector that stays bubble-free.",
+   "signal": "want",
+   "weight": 3,
+   "pain": "bubbles"
+  },
+  {
+   "feature": "built-in screen protector",
+   "category": "protection",
+   "platform": "retail",
+   "source_url": "https://www.staples.com/ptd/review/TS114552517",
+   "evidence": "Reviewer: OtterBox-style protector cracked easily as it lifted from the inner case.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "lifts; cracks"
+  },
+  {
+   "feature": "built-in screen protector",
+   "category": "protection",
+   "platform": "forum",
+   "source_url": "https://tomsguide.com/phones/i-have-never-bought-an-official-phone-case-and-i-wont-until-apple-and-samsung-make-some-changes",
+   "evidence": "Tom's Guide forum: case with integrated screen protector annoys user though kept anyway.",
+   "signal": "complaint",
+   "weight": 2,
+   "pain": "annoying feel"
+  },
+  {
+   "feature": "built-in screen protector",
+   "category": "protection",
+   "platform": "forum",
+   "source_url": "https://forums.tomsguide.com/threads/my-phone-case-has-a-screen-protector-that-annoys-the-heck-out-of-me-%E2%80%94-but-i-wouldn%E2%80%99t-ditch-it.530247/latest",
+   "evidence": "Integrated case screen cover annoying but owner would not ditch it.",
+   "signal": "complaint",
+   "weight": 2,
+   "pain": "annoying feel"
+  },
+  {
+   "feature": "built-in screen protector",
+   "category": "protection",
+   "platform": "blog_review",
+   "source_url": "https://engadget.com/z-fold-3-long-term-durability-report-heres-what-samsung-still-cant-get-right-130053466.html",
+   "evidence": "Z Fold 3 built-in protector bubbles after a year and grit gets under it.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "bubbles; dust"
+  },
+  {
+   "feature": "built-in screen protector",
+   "category": "protection",
+   "platform": "forum",
+   "source_url": "https://r1.community.samsung.com/t5/galaxy-z/zflip-6-issue/m-p/33826863/highlight/true",
+   "evidence": "Z Flip 6 protector peeling and bubbling at fold after ten months.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "peeling"
+  },
+  {
+   "feature": "built-in screen protector",
+   "category": "protection",
+   "platform": "forum",
+   "source_url": "https://eu.community.samsung.com/t5/galaxy-z-fold-z-flip/screen-protector-peeling/m-p/5625503/highlight/true",
+   "evidence": "Users report built-in protector peeling; replacement costs and short warranty frustrate.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "peeling; paid replacement"
+  },
+  {
+   "feature": "built-in screen protector",
+   "category": "protection",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/in-store-apple-applied-belkin-screen-protector-defects-17-pro-max.2466938/",
+   "evidence": "Store-applied Belkin protector on 17 Pro Max shows defects.",
+   "signal": "complaint",
+   "weight": 2,
+   "pain": "defects"
+  },
+  {
+   "feature": "built-in screen protector",
+   "category": "protection",
+   "platform": "forum",
+   "source_url": "https://discussions.apple.com/thread/250133955",
+   "evidence": "Thread on screen protector defect.",
+   "signal": "complaint",
+   "weight": 2,
+   "pain": "defects"
+  },
+  {
+   "feature": "lanyard / crossbody strap",
+   "category": "grip_carry",
+   "platform": "retail",
+   "source_url": "https://bestbuy.com/site/reviews/casetify-rope-cross-body-phone-strap-compatible-with-most-cell-phone-devices-black/6554908",
+   "evidence": "Grommet tab on case that holds lanyard broke after two months.",
+   "signal": "complaint",
+   "weight": 4,
+   "pain": "attachment breaks"
+  },
+  {
+   "feature": "lanyard / crossbody strap",
+   "category": "grip_carry",
+   "platform": "retail",
+   "source_url": "https://bestbuy.com/site/reviews/casetify-rope-cross-body-phone-strap-compatible-with-most-cell-phone-devices-black/6554908",
+   "evidence": "Wants strap attachment that will not fail and drop phone.",
+   "signal": "want",
+   "weight": 4,
+   "pain": "attachment breaks"
+  },
+  {
+   "feature": "lanyard / crossbody strap",
+   "category": "grip_carry",
+   "platform": "retail",
+   "source_url": "https://www.desertcart.com/products/83731202",
+   "evidence": "Wrist strap kept breaking and phone dropped more than once.",
+   "signal": "complaint",
+   "weight": 4,
+   "pain": "strap breaks; drops"
+  },
+  {
+   "feature": "lanyard / crossbody strap",
+   "category": "grip_carry",
+   "platform": "retail",
+   "source_url": "https://www.rokform.com/collections/replacement-parts/products/rokform-detachable-lanyard",
+   "evidence": "Rokform owner: first lanyard tore through the case.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "tears through case"
+  },
+  {
+   "feature": "lanyard / crossbody strap",
+   "category": "grip_carry",
+   "platform": "retail",
+   "source_url": "https://www.desertcart.co.th/products/200974916",
+   "evidence": "Part connecting to clip snapped very early.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "clip snaps"
+  },
+  {
+   "feature": "lanyard / crossbody strap",
+   "category": "grip_carry",
+   "platform": "retail",
+   "source_url": "https://www.walmart.com/ip/16683615522",
+   "evidence": "Wrist-strap attachment had a sharp metal piece that could shred the ribbon.",
+   "signal": "complaint",
+   "weight": 2,
+   "pain": "sharp hardware"
+  },
+  {
+   "feature": "lanyard / crossbody strap",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://www.cultofmac.com/?p=773154",
+   "evidence": "Review argues lanyard stops drops, implying strap is relied on as safety.",
+   "signal": "complaint",
+   "weight": 1,
+   "pain": "relies on weak anchor"
+  },
+  {
+   "feature": "battery case",
+   "category": "power_charging",
+   "platform": "retail",
+   "source_url": "https://www.bestbuy.com/site/reviews/tech21-evo-endurance-external-battery-case-for-apple-iphone-6-and-6s-smokey-black/5173900?page=2",
+   "evidence": "Reviewer: case a little too bulky and gets too hot.",
+   "signal": "complaint",
+   "weight": 4,
+   "pain": "bulk; adds heat"
+  },
+  {
+   "feature": "battery case",
+   "category": "power_charging",
+   "platform": "retail",
+   "source_url": "https://www.bestbuy.com/site/reviews/tech21-evo-endurance-external-battery-case-for-apple-iphone-6-and-6s-smokey-black/5173900?page=2",
+   "evidence": "Wants battery case that stays cool and slim.",
+   "signal": "want",
+   "weight": 4,
+   "pain": "bulk; adds heat"
+  },
+  {
+   "feature": "battery case",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://nerdbot.com/2026/03/26/do-phone-cases-cause-overheating-unpacking-the-truth-about-smartphone-heat-and-cases/",
+   "evidence": "Poorly designed cases trap heat; wireless charging through bulky case adds warmth.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "adds heat"
+  },
+  {
+   "feature": "battery case",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://bgr.com/2177174/can-phone-case-affect-battery",
+   "evidence": "Dense bulky cases reduce airflow and may trigger thermal throttling.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "adds heat"
+  },
+  {
+   "feature": "battery case",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://www.globalsources.com/knowledge/ugly-iphone-battery-case-draws-flak-from-consumers/",
+   "evidence": "Apple's battery case drew consumer flak for ugly hump design.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "ugly; bulk"
+  },
+  {
+   "feature": "battery case",
+   "category": "power_charging",
+   "platform": "blog_review",
+   "source_url": "https://tech.co/?p=215879",
+   "evidence": "Article welcomes affordable slim battery case, implying existing ones are fat and costly.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "bulk; cost"
+  },
+  {
+   "feature": "battery case",
+   "category": "power_charging",
+   "platform": "retail",
+   "source_url": "https://www.bestbuy.com/site/reviews/apple-iphone-11-smart-battery-case-black/6306328?page=9",
+   "evidence": "Battery case reviews repeatedly mention weight and bulk.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "bulk; weight"
+  },
+  {
+   "feature": "flip / folio cover",
+   "category": "protection",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/folio-style-with-camera-opening.1690830",
+   "evidence": "Folio cover gets in the way of taking photos; awkward holding cover half open.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "blocks camera"
+  },
+  {
+   "feature": "flip / folio cover",
+   "category": "protection",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/folio-style-with-camera-opening.1690830",
+   "evidence": "Wants folio that folds back without blocking camera.",
+   "signal": "want",
+   "weight": 3,
+   "pain": "blocks camera"
+  },
+  {
+   "feature": "flip / folio cover",
+   "category": "protection",
+   "platform": "forum",
+   "source_url": "https://r1.community.samsung.com/t5/galaxy-z/samsung-flip-cover-is-so-annoying-to-use/td-p/12773298",
+   "evidence": "Samsung flip cover hangs about and is annoying to use.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "floppy cover"
+  },
+  {
+   "feature": "flip / folio cover",
+   "category": "protection",
+   "platform": "forum",
+   "source_url": "https://forums.androidcentral.com/threads/galaxy-note-10-1-book-cover-case.260652",
+   "evidence": "Opening the book cover blocks the camera; cover can slide across screen and scratch.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "blocks camera; scratches"
+  },
+  {
+   "feature": "flip / folio cover",
+   "category": "protection",
+   "platform": "forum",
+   "source_url": "https://r1.community.samsung.com/t5/galaxy-s/flip-cover-stopped-working-after-update/m-p/9334265/highlight/true",
+   "evidence": "Smart flip cover stopped working after software update.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "smart cover breaks"
+  },
+  {
+   "feature": "flip / folio cover",
+   "category": "tech_smart",
+   "platform": "forum",
+   "source_url": "https://forums.androidcentral.com/threads/s-view-case-potential-bug-issue.450605",
+   "evidence": "S-View case users report potential bug issues with window cover.",
+   "signal": "complaint",
+   "weight": 2,
+   "pain": "smart cover bugs"
+  },
+  {
+   "feature": "camera cover",
+   "category": "camera",
+   "platform": "forum",
+   "source_url": "https://forums.androidcentral.com/threads/interesting-case-with-a-sliding-camera-cover.1009336",
+   "evidence": "Sliding camera cover worries users: must slide aside, bad for candid shots.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "slow to open"
+  },
+  {
+   "feature": "camera cover",
+   "category": "camera",
+   "platform": "forum",
+   "source_url": "https://forums.androidcentral.com/threads/interesting-case-with-a-sliding-camera-cover.1009336",
+   "evidence": "Wants lens protection that does not need manual action before photos.",
+   "signal": "want",
+   "weight": 3,
+   "pain": "slow to open"
+  },
+  {
+   "feature": "camera cover",
+   "category": "camera",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/folio-case.2151028",
+   "evidence": "Cases may not cover the camera area or the sides fully.",
+   "signal": "complaint",
+   "weight": 2,
+   "pain": "incomplete coverage"
+  },
+  {
+   "feature": "flip / folio cover",
+   "category": "other",
+   "platform": "forum",
+   "source_url": "https://forums.macrumors.com/threads/smart-folio-apple-vs-3rd-party.2298840/page-2",
+   "evidence": "Folio discussion compares Apple vs third-party quality and fit.",
+   "signal": "complaint",
+   "weight": 1,
+   "pain": "fit and quality"
+  },
+  {
+   "feature": "wallet case",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://www.aol.com/articles/why-theres-simply-no-phone-111700668.html",
+   "evidence": "Wallet cases add thickness so phone won't lie flat and bulge digs into thigh.",
+   "signal": "complaint",
+   "weight": 3,
+   "pain": "bulk; won't lie flat"
+  },
+  {
+   "feature": "wallet case",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://www.alibaba.com/product-insights/plaid-iphone-case-vs-wallet-case-which-is-actually-less-annoying-to-use-every-day.html",
+   "evidence": "Comparison of wallet vs plain case daily annoyance (low-quality source).",
+   "signal": "complaint",
+   "weight": 1,
+   "pain": "bulk"
+  },
+  {
+   "feature": "case in general",
+   "category": "protection",
+   "platform": "blog_review",
+   "source_url": "https://www.cultofmac.com/news/things-i-hate-about-iphone-x",
+   "evidence": "Slippery phone body noted; cases supposed to help grip.",
+   "signal": "complaint",
+   "weight": 2,
+   "pain": "slippery"
+  },
+  {
+   "feature": "foldable cases",
+   "category": "protection",
+   "platform": "blog_review",
+   "source_url": "https://bgr.com/2177174/can-phone-case-affect-battery",
+   "evidence": "BGR piece notes cases can hurt foldables per Reddit and YouTube feedback (from search summary).",
+   "signal": "complaint",
+   "weight": 2,
+   "pain": "foldable incompatibility"
+  }
+ ]
+}
