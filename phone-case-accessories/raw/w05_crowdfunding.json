@@ -1,0 +1,593 @@
+{
+ "worker": "w05",
+ "platform_scope": "Kickstarter, Indiegogo, Makuake, Wadiz, BackerKit/PledgeBox via press snippets. WebSearch budget exhausted after 17 results; all WebFetch calls failed (hosts not resolvable), so records are from search snippets only.",
+ "queries_run": [
+  "kickstarter phone case with storage",
+  "indiegogo phone case multi-tool (rate-limited, no result)",
+  "kickstarter phone case tripod",
+  "kickstarter phone case second screen e-ink",
+  "indiegogo phone case keyboard",
+  "crowdfunded phone case most funded",
+  "indiegogo phone case multi-tool knife bottle opener",
+  "kickstarter modular phone case",
+  "indiegogo phone case camera grip",
+  "makuake スマホケース",
+  "kickstarter MagSafe phone case wallet kickstand funded",
+  "Wadiz phone case",
+  "kickstarter phone case built-in power bank battery",
+  "kickstarter phone case AirTag slot OR lanyard OR grip ring",
+  "kickstarter phone case thermal camera OR sensor OR projector OR cooling",
+  "Selfix iPhone case rear display kickstarter",
+  "kickstarter iPhone case game controller OR trackpad",
+  "Mous Limitless indiegogo raised backers"
+ ],
+ "records": [
+  {
+   "feature": "rugged ultra-slim shock protection",
+   "category": "protection",
+   "platform": "indiegogo",
+   "source_url": "https://www.salon.com/2017/07/11/2-million-dollar-iphone-case",
+   "evidence": "Mous Limitless: AiroShock slim case, 45ft drop claim; ~$2-2.5M and ~50,000 backers, most funded phone case on crowdfunding",
+   "signal": "want",
+   "weight": 5
+  },
+  {
+   "feature": "slim profile",
+   "category": "aesthetic_personal",
+   "platform": "indiegogo",
+   "source_url": "https://uk.news.yahoo.com/mous-co-founder-mission-create-122113186.html",
+   "evidence": "Mous Limitless pitched ultra-slim yet protective; ~50,000 backers per Yahoo coverage",
+   "signal": "want",
+   "weight": 5
+  },
+  {
+   "feature": "MagSafe wallet card holder",
+   "category": "storage",
+   "platform": "kickstarter",
+   "source_url": "https://prnewswire.com/news-releases/esr-announces-kickstarter-success-of-worlds-1st-magsafe-wallet-with-full-apple-certified-find-my-301842119.html",
+   "evidence": "ESR HaloLock Geo Wallet: MagSafe card wallet; $1.84M raised vs $50k goal",
+   "signal": "idea",
+   "weight": 5
+  },
+  {
+   "feature": "Find My tracking built in",
+   "category": "tech_smart",
+   "platform": "kickstarter",
+   "source_url": "https://macrumors.com/2023/03/14/esr-halolock-geo-wallet-stand",
+   "evidence": "ESR Geo Wallet adds Apple-certified Find My; part of $1.84M Kickstarter",
+   "signal": "idea",
+   "weight": 5
+  },
+  {
+   "feature": "wallet card swings out as kickstand",
+   "category": "stand_mount",
+   "platform": "kickstarter",
+   "source_url": "https://macrumors.com/2023/03/14/esr-halolock-geo-wallet-stand",
+   "evidence": "ESR Geo wallet card portion swings out as a stand; $1.84M Kickstarter",
+   "signal": "idea",
+   "weight": 5
+  },
+  {
+   "feature": "magnetic mounts ecosystem",
+   "category": "stand_mount",
+   "platform": "kickstarter",
+   "source_url": "https://www.kicktraq.com/projects/peak-design/mobile-by-peak-design-phone-cases-mounts-chargers-magsafe/",
+   "evidence": "Peak Design Mobile: cases, mounts, chargers; listing says >$1.195M raised, $1M reported in 4 days",
+   "signal": "idea",
+   "weight": 5
+  },
+  {
+   "feature": "MagSafe-compatible case",
+   "category": "power_charging",
+   "platform": "kickstarter",
+   "source_url": "https://www.kicktraq.com/projects/peak-design/mobile-by-peak-design-phone-cases-mounts-chargers-magsafe/",
+   "evidence": "Peak Design Mobile magnet-based case system; >$1M in four days",
+   "signal": "idea",
+   "weight": 5
+  },
+  {
+   "feature": "modular add-on slots",
+   "category": "tech_smart",
+   "platform": "kickstarter",
+   "source_url": "https://backerkit.com/projects/nexpaq/nexpaq-the-first-truly-modular-smartphone-case",
+   "evidence": "Nexpaq modular case, 6 module slots; $279,758 vs $50k goal (BackerKit)",
+   "signal": "idea",
+   "weight": 4
+  },
+  {
+   "feature": "built-in battery",
+   "category": "power_charging",
+   "platform": "kickstarter",
+   "source_url": "https://www.engadget.com/2015-04-29-nexpaq-modular-phone-case.html",
+   "evidence": "Nexpaq case includes 1,000mAh battery plus modules; $279,758 raised",
+   "signal": "idea",
+   "weight": 4
+  },
+  {
+   "feature": "SD card reader module",
+   "category": "storage",
+   "platform": "kickstarter",
+   "source_url": "https://liliputing.com/2015/04/who-needs-a-modular-phone-when-a-modular-case-might-do-crowdfunding.html",
+   "evidence": "Nexpaq SD card reader module among swappable modules, speaker, hotkey, battery",
+   "signal": "idea",
+   "weight": 4
+  },
+  {
+   "feature": "second Android phone on case back",
+   "category": "tech_smart",
+   "platform": "kickstarter",
+   "source_url": "https://phonearena.com/news/Eye-the-iPhone-case-with-an-Android-phone-on-back-raises-over-600000-on-Kickstarter_id93061",
+   "evidence": "Eye: iPhone case with Android phone on back, 2800mAh battery; over $600,000 raised",
+   "signal": "idea",
+   "weight": 5
+  },
+  {
+   "feature": "extended battery accessory",
+   "category": "power_charging",
+   "platform": "kickstarter",
+   "source_url": "https://phonearena.com/news/Eye-the-iPhone-case-with-an-Android-phone-on-back-raises-over-600000-on-Kickstarter_id93061",
+   "evidence": "Eye case battery upgradeable from 2800 to 10,000mAh via accessory",
+   "signal": "idea",
+   "weight": 4
+  },
+  {
+   "feature": "e-ink second screen",
+   "category": "tech_smart",
+   "platform": "indiegogo",
+   "source_url": "https://indiegogo.com/projects/popslate-2-smart-second-screen-for-iphone",
+   "evidence": "popSLATE 2 E-Ink back screen for iPhone; raised over $1M, later closed down",
+   "signal": "idea",
+   "weight": 5
+  },
+  {
+   "feature": "e-ink second screen",
+   "category": "tech_smart",
+   "platform": "kickstarter",
+   "source_url": "https://www.t3.com/au/news/android-second-screen-inkcase-plus-smashes-kickstarter-goal",
+   "evidence": "InkCase Plus 3.5in e-ink module for Android; smashed $100K Kickstarter goal",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "e-ink display case",
+   "category": "tech_smart",
+   "platform": "kickstarter",
+   "source_url": "https://imore.com/check-out-oaxis-inkcase-iphone-7-plus-kickstarter",
+   "evidence": "Oaxis InkCase i7 Plus 5.2in E Ink screen for photos, to-dos, ebooks; $89",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "e-ink back display",
+   "category": "tech_smart",
+   "platform": "makuake",
+   "source_url": "https://www.makuake.com/project/voero/",
+   "evidence": "Voero: Makuake case with e-paper back showing images with no charging; funding not seen",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "rear AMOLED selfie display",
+   "category": "camera",
+   "platform": "kickstarter",
+   "source_url": "https://petapixel.com/2026/03/23/dockcase-selfix-hands-on-the-case-that-replaces-your-selfie-camera/",
+   "evidence": "Dockcase Selfix: 1.6in round rear touch display for selfies with rear cameras; $79 early bird; funding not found",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "microSD slot in case",
+   "category": "storage",
+   "platform": "kickstarter",
+   "source_url": "https://m.gsmarena.com/selfix_iphone_case_handson_a_case_with_a_rear_display_and_a_microsd_slot-amp-72070.php",
+   "evidence": "Selfix case has microSD slot up to 2TB; phone must be removed to swap cards",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "microSD slot in case",
+   "category": "storage",
+   "platform": "kickstarter",
+   "source_url": "https://www.phonearena.com/news/Crowdfunded-ExoDrive-case-adds-a-microSD-slot-to-your-phone_id65207",
+   "evidence": "ExoDrive 2015 microSD case for phones lacking slot; ghacks reported backers never received product",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "action button",
+   "category": "tech_smart",
+   "platform": "kickstarter",
+   "source_url": "https://www.backerkit.com/projects/bitmolab/bangcase-the-worlds-first-action-button-phone-case",
+   "evidence": "BangCase action-button case with own battery and chip; $98,456 vs $10k goal, 295 backers",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "passive cooling aluminum",
+   "category": "protection",
+   "platform": "pledgebox",
+   "source_url": "https://www.pledgebox.com/projects/caliv-m1-passive-cooling-aluminum-case-for-iphone",
+   "evidence": "CALIV M1 passive-cooling aluminum iPhone case; only 26 backers",
+   "signal": "idea",
+   "weight": 1
+  },
+  {
+   "feature": "battery case that charges AirPods",
+   "category": "power_charging",
+   "platform": "kickstarter",
+   "source_url": "https://techcrunch.com/?p=1537380",
+   "evidence": "PodCase by Pebble founder: iPhone battery case that also stores and charges AirPods; funding not seen",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "earbud/AirPods storage",
+   "category": "storage",
+   "platform": "kickstarter",
+   "source_url": "https://9to5mac.com/2017/09/07/pebble-podcase-airpods-iphone/",
+   "evidence": "PodCase stores AirPods inside iPhone case",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "iPhone case iXtra battery plus storage",
+   "category": "storage",
+   "platform": "kickstarter",
+   "source_url": "https://www.cultofmac.com/458574/ixtra-iphone-case-kickstarter",
+   "evidence": "iXtra Kickstarter battery and storage case for iPhone; outcome not found",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "22-tool multitool",
+   "category": "tools_utility",
+   "platform": "indiegogo",
+   "source_url": "https://newatlas.com/taskone-iphone-pocket-knife/25580",
+   "evidence": "TaskOne iPhone case: 22 steel tools, serrated knife, ruler, bottle opener, kickstand; successful Indiegogo",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "bottle opener",
+   "category": "tools_utility",
+   "platform": "indiegogo",
+   "source_url": "https://indiegogo.com/projects/readycase",
+   "evidence": "ReadyCase back multitool: bottle opener, screwdriver, blades; $40 8GB case incl. storage",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "built-in screwdriver/tools",
+   "category": "tools_utility",
+   "platform": "indiegogo",
+   "source_url": "https://indiegogo.com/projects/readycase",
+   "evidence": "ReadyCase offered flat-head screwdriver and blades on case; funding not seen",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "flip-out blade",
+   "category": "tools_utility",
+   "platform": "indiegogo",
+   "source_url": "https://www.t3.com/active/outdoor-tech/is-it-a-knife-is-it-a-phone-holder-its-both-and-more",
+   "evidence": "Adappt XT: flip-out tanto blade, hex cutouts, bottle opener on phone case",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "titanium stand with multitool",
+   "category": "tools_utility",
+   "platform": "indiegogo",
+   "source_url": "https://indiegogo.com/projects/all-in-1-titanium-foldable-edc-phone-stand",
+   "evidence": "AceStand: titanium foldable phone stand with bottle opener, pry bar, screwdriver, hex wrench",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "credit-card sized tripod stand",
+   "category": "stand_mount",
+   "platform": "kickstarter",
+   "source_url": "https://techcrunch.com/2016/06/27/pocket-tripod-is-a-credit-card-sized-phone-holder-that-fits-in-your-wallet",
+   "evidence": "Pocket Tripod: wallet-sized stand; >$260,000 from 8,000+ backers; most requested change was case compatibility",
+   "signal": "want",
+   "weight": 5
+  },
+  {
+   "feature": "case-compatible tripod",
+   "category": "stand_mount",
+   "platform": "kickstarter",
+   "source_url": "https://phonearena.com/news/Ingenious-engineering-meets-a-good-idea-a-credit-card-sized-tripod-for-your-smartphone_id81473",
+   "evidence": "Pocket Tripod redesign built to work with phones in cases after backer requests",
+   "signal": "want",
+   "weight": 4
+  },
+  {
+   "feature": "tripod adapter",
+   "category": "stand_mount",
+   "platform": "kickstarter",
+   "source_url": "https://androidcentral.com/check-out-kickstand-and-tripod-adapter-kickstarter",
+   "evidence": "Kickstand4u adapter adds tripod mounting and kickstand to devices; funding not seen",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "telescopic stand",
+   "category": "stand_mount",
+   "platform": "kickstarter",
+   "source_url": "https://www.dpreview.com/articles/9625294342/keyprop-tripod",
+   "evidence": "Keyprop pocket smartphone tripod; LOOKSTAND telescopic stand raises phone 7in; funding not seen",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "camera shutter button grip",
+   "category": "camera",
+   "platform": "indiegogo",
+   "source_url": "https://techcrunch.com/?p=1110627",
+   "evidence": "Moment iPhone case with grip and dedicated dual-stage shutter button; Indiegogo goal $100,000",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "battery camera grip",
+   "category": "camera",
+   "platform": "indiegogo",
+   "source_url": "https://petapixel.com/2024/08/06/shiftcams-new-snapseries-are-accessories-for-its-iphone-snapgrip-system",
+   "evidence": "ShiftCam SnapGrip system with battery grip from $94, launched Indiegogo",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "camera grip with physical controls",
+   "category": "camera",
+   "platform": "indiegogo",
+   "source_url": "https://indiegogo.com/projects/fjorden-faster-camera-controls-for-your-iphone",
+   "evidence": "Fjorden pocketable pro iPhone camera grip; Pictar Pro camera-style grip also on Indiegogo",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "bluetooth shutter grip",
+   "category": "camera",
+   "platform": "indiegogo",
+   "source_url": "https://indiegogo.com/projects/just-mobile-shuttergrip-2",
+   "evidence": "Just Mobile ShutterGrip 2 Bluetooth grip folds landscape/portrait",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "slide-out physical keyboard",
+   "category": "tech_smart",
+   "platform": "kickstarter",
+   "source_url": "https://imore.com/spike-kickstarter-project-looks-give-iphone-physical-keyboard",
+   "evidence": "Spike TypeSmart BlackBerry-style keyboard case for iPhone on Kickstarter",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "physical keyboard",
+   "category": "tech_smart",
+   "platform": "indiegogo",
+   "source_url": "https://androidauthority.com/physical-keyboard-mod-moto-z-launches-indiegogo-757179",
+   "evidence": "Moto Z keyboard mod, $100K goal, $60 backer price",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "keyboard/trackpad/gamepad convertible",
+   "category": "tech_smart",
+   "platform": "indiegogo",
+   "source_url": "https://indiegogo.com/projects/a-second-screen-for-your-smartphone",
+   "evidence": "castAway case converts to keyboard, trackpad, game controller; $457,474 from 2,233 backers per snippet",
+   "signal": "idea",
+   "weight": 4
+  },
+  {
+   "feature": "keyboard foldaway",
+   "category": "tech_smart",
+   "platform": "kickstarter",
+   "source_url": "https://www.cultofmac.com/news/spike-case-adds-foldaway-keyboard-to-iphone-kickstarter",
+   "evidence": "Spike case foldaway keyboard for iPhone, Kickstarter",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "slide-out gamepad",
+   "category": "tech_smart",
+   "platform": "kickstarter",
+   "source_url": "https://www.phonearena.com/news/Kickstarter-project-Bladepad-adds-physical-game-controls-to-your-iPhone_id32983",
+   "evidence": "Bladepad: detachable case with slide-out dual-stick gamepad, $99",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "battery-free capacitive game buttons",
+   "category": "tech_smart",
+   "platform": "kickstarter",
+   "source_url": "https://ubergizmo.com/2012/12/wyncase-ios-game-case-delivers-physical-buttons/amp",
+   "evidence": "WynCASE buttons use capacitive touch, no battery; backers from $30",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "solar-powered controller case",
+   "category": "power_charging",
+   "platform": "kickstarter",
+   "source_url": "https://ubergizmo.com/2012/12/the-flipside-is-a-solar-powered-gaming-controller-case-for-your-iphone",
+   "evidence": "FlipSide solar-powered game controller case for iPhone",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "thermal imaging attachment",
+   "category": "tools_utility",
+   "platform": "kickstarter",
+   "source_url": "https://hackaday.com/2012/12/15/a-thermal-imaging-camera-for-your-phone",
+   "evidence": "IR-Blue Bluetooth thermal sensor for phones, shipped ~$200; Mu thermal camera reported vaporware",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "MagSafe card wallet with stand and grip",
+   "category": "stand_mount",
+   "platform": "kickstarter",
+   "source_url": "https://www.kicktraq.com/projects/elliothavok/dash-3-in-1-magsafe-wallet-stand-fold-grip/",
+   "evidence": "DASH 3-in-1 MagSafe wallet, stand, fold grip: $32,331 vs $5k goal",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "leather wallet stand",
+   "category": "storage",
+   "platform": "kickstarter",
+   "source_url": "https://backerkit.com/projects/zenlet/cache-30-designed-for-the-perfect-mobile-experience",
+   "evidence": "Cache 3.0 leather wallet and stand: $56,196, 814 backers",
+   "signal": "idea",
+   "weight": 3
+  },
+  {
+   "feature": "magnetic card wallet with ID slot and stand",
+   "category": "storage",
+   "platform": "kickstarter",
+   "source_url": "https://www.kicktraq.com/projects/three1design/hellomaco-phone-stand-wallet-magsafe-compatible/",
+   "evidence": "Hellomaco: stand, 4-card magnetic wallet, ID slot; AUD 40,948 vs 10k goal",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "paper wallet stand",
+   "category": "storage",
+   "platform": "kickstarter",
+   "source_url": "https://www.backerkit.com/projects/vatora/vatora-paper-wallet-phone-stand",
+   "evidence": "Vatora paper wallet phone stand: $4,138 vs $3,000 goal",
+   "signal": "idea",
+   "weight": 1
+  },
+  {
+   "feature": "MagSafe-focused case",
+   "category": "power_charging",
+   "platform": "kickstarter",
+   "source_url": "https://www.kicktraq.com/projects/johnrokos/opencase-magsafe-perfected/",
+   "evidence": "OpenCase MagSafe case: $18,145 vs $10k goal, 147 backers",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "one-finger grip",
+   "category": "grip_carry",
+   "platform": "kickstarter",
+   "source_url": "https://forums.macrumors.com/threads/elliptigrip-case-kickstarter-project-hold-your-iphone-with-one-finger.1345404",
+   "evidence": "Elliptigrip case Kickstarter to hold iPhone with one finger",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "dog-breed grip and case set",
+   "category": "grip_carry",
+   "platform": "makuake",
+   "source_url": "https://www.makuake.com/project/ohanas/",
+   "evidence": "ohanas: grip plus case sets by dog breed; funding not seen",
+   "signal": "idea",
+   "weight": 1
+  },
+  {
+   "feature": "magnetic detachable case no adhesive",
+   "category": "aesthetic_personal",
+   "platform": "makuake",
+   "source_url": "https://www.makuake.com/project/cachitto/",
+   "evidence": "CACHITTO: adhesive-free detachable case fitting nearly any smartphone",
+   "signal": "idea",
+   "weight": 1
+  },
+  {
+   "feature": "waterproof 25m",
+   "category": "protection",
+   "platform": "makuake",
+   "source_url": "https://www.makuake.com/project/seawag/",
+   "evidence": "SEAWAG waterproof case to 25m, universal fit, early price 4,080 yen",
+   "signal": "idea",
+   "weight": 1
+  },
+  {
+   "feature": "extreme temperature insulation",
+   "category": "protection",
+   "platform": "makuake",
+   "source_url": "https://www.makuake.com/project/phoozy/",
+   "evidence": "PHOOZY outdoor case protecting phone from extreme heat and cold",
+   "signal": "idea",
+   "weight": 1
+  },
+  {
+   "feature": "camera-hole-free folio",
+   "category": "aesthetic_personal",
+   "platform": "makuake",
+   "source_url": "https://www.makuake.com/project/camhide/",
+   "evidence": "CAMHIDE leather folio with no rear camera hole; FREEDOM covers lens bump with laser perforation",
+   "signal": "idea",
+   "weight": 1
+  },
+  {
+   "feature": "domestic craft leather multi-function wallet case",
+   "category": "storage",
+   "platform": "makuake",
+   "source_url": "https://www.makuake.com/project/fumikoda/",
+   "evidence": "FUMIKODA Made-in-Japan multifunction case to go out without wallet or bag",
+   "signal": "idea",
+   "weight": 1
+  },
+  {
+   "feature": "retro gamepad-style accessory case",
+   "category": "aesthetic_personal",
+   "platform": "wadiz",
+   "source_url": "https://www.wadiz.kr/funding/409364",
+   "evidence": "RetroPad AirPods Pro 3 case, design chosen via Instagram poll (AirPods, not phone)",
+   "signal": "idea",
+   "weight": 1
+  },
+  {
+   "feature": "clip-on grip strap",
+   "category": "grip_carry",
+   "platform": "wadiz",
+   "source_url": "https://www.wadiz.kr/funding/413622",
+   "evidence": "TripClip 7cm grip clip on Wadiz; funding not seen",
+   "signal": "idea",
+   "weight": 1
+  },
+  {
+   "feature": "dual SIM adapter case",
+   "category": "tech_smart",
+   "platform": "indiegogo",
+   "source_url": "https://indiegogo.com/projects/airphone-turn-iphone-into-a-dual-sim-mobile-device--6",
+   "evidence": "AirPhone turns iPhone into dual SIM device via case; funding not seen",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "slim battery case",
+   "category": "power_charging",
+   "platform": "indiegogo",
+   "source_url": "https://indiegogo.com/projects/thincase-thinnest-all-in-one-iphone-battery-case",
+   "evidence": "THINCASE: 3000mAh built-in battery all-in-one iPhone case",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "vitals sensor bumper",
+   "category": "health_safety",
+   "platform": "kickstarter",
+   "source_url": "https://hypebeast.com/2015/4/moscase-modular-smartphone-cases",
+   "evidence": "Moscase modular case bumper senses pulse, temperature, body impedance",
+   "signal": "idea",
+   "weight": 2
+  },
+  {
+   "feature": "antenna boost",
+   "category": "tech_smart",
+   "platform": "indiegogo",
+   "source_url": "https://indiegogo.com/projects/meet-the-world-s-first-super-antenna-iphone-case",
+   "evidence": "Firefly super antenna iPhone case on Indiegogo and BackerKit; funding not seen",
+   "signal": "idea",
+   "weight": 2
+  }
+ ]
+}

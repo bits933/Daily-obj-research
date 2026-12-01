@@ -1,0 +1,620 @@
+{
+ "worker": "w11",
+ "platform_scope": "Non-US: Japan, Korea, China, India, SEA, Europe (search snippets only; WebFetch blocked by network, search budget exhausted after 12 queries)",
+ "queries_run": [
+  "手帳型ケース 人気 理由 カード収納 スマホケース",
+  "スマホケース 便利 機能 ストラップホール ショルダー",
+  "그립톡 인기 폰케이스 카드 수납",
+  "手机壳 推荐 功能 小红书 挂绳 支架",
+  "flip cover india why popular phone case card slot",
+  "Handykette Trend Handyhülle mit Kartenfach",
+  "Suica IC card slot phone case Japan pass case",
+  "Japan phone case trends smartphone shoulder strap kawaii deco charms",
+  "Korea phone case trend griptok smart tok card holder mirror case",
+  "폰케이스 카드 수납 후기 불편 장점",
+  "China phone case trend Xiaohongshu lanyard crossbody",
+  "shopee best selling phone case features philippines malaysia indonesia"
+ ],
+ "records": [
+  {
+   "feature": "card pocket in flip case (wallet replacement)",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://my-best.com/22671",
+   "evidence": "Notebook-style cases popular in Japan for card pockets; fewer things to carry on short outings, works as wallet.",
+   "signal": "praise",
+   "weight": 5,
+   "region": "japan"
+  },
+  {
+   "feature": "IC/transit card compatibility",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://my-best.com/22671",
+   "evidence": "Japan's card society and growth of transit IC card use cited as background for flip-case popularity.",
+   "signal": "want",
+   "weight": 4,
+   "region": "japan"
+  },
+  {
+   "feature": "flap doubles as kickstand",
+   "category": "stand_mount",
+   "platform": "blog_review",
+   "source_url": "https://my-best.com/22671",
+   "evidence": "Flip cover flap works as a stand for video watching and calls.",
+   "signal": "praise",
+   "weight": 4,
+   "region": "japan"
+  },
+  {
+   "feature": "full-body drop and screen protection (flip)",
+   "category": "protection",
+   "platform": "blog_review",
+   "source_url": "https://my-best.com/22671",
+   "evidence": "Full-coverage structure protects phone and screen from drops and scratches.",
+   "signal": "praise",
+   "weight": 4,
+   "region": "japan"
+  },
+  {
+   "feature": "notebook/business-style look",
+   "category": "aesthetic_personal",
+   "platform": "blog_review",
+   "source_url": "https://my-best.com/22671",
+   "evidence": "Japan's stationery/notebook culture and business 'planner feel' make flip cases appealing to older users.",
+   "signal": "praise",
+   "weight": 3,
+   "region": "japan"
+  },
+  {
+   "feature": "slim lightweight clear case (youth preference)",
+   "category": "aesthetic_personal",
+   "platform": "blog_review",
+   "source_url": "https://my-best.com/22671",
+   "evidence": "Ages 30-60 use flip cases for cards/protection; younger people increasingly choose light, thin cover or clear cases and call flip cases uncool.",
+   "signal": "complaint",
+   "weight": 4,
+   "region": "japan"
+  },
+  {
+   "feature": "detachable crossbody shoulder strap",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://www.businessinsider.jp/article/294211/",
+   "evidence": "Reviewer attached shoulder strap only when going out; hands free and convenient.",
+   "signal": "praise",
+   "weight": 5,
+   "region": "japan"
+  },
+  {
+   "feature": "carabiner-expandable strap",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://www.businessinsider.jp/article/294211/",
+   "evidence": "Strap can take a carabiner to hang earphone case or pouch, seen as an attractive extension.",
+   "signal": "praise",
+   "weight": 3,
+   "region": "japan"
+  },
+  {
+   "feature": "adjustable-length strap with swivel hooks",
+   "category": "grip_carry",
+   "platform": "rakuten",
+   "source_url": "https://item.rakuten.co.jp/anve/best_vc-368/",
+   "evidence": "Strap adjustable about 70-135cm; swivel clips resist tangling; removable to swap per outfit.",
+   "signal": "praise",
+   "weight": 3,
+   "region": "japan"
+  },
+  {
+   "feature": "back ring for strap/charm and drop prevention",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://www.businessinsider.jp/article/294211/",
+   "evidence": "Removable back ring lets users attach strap or charm and helps prevent drops.",
+   "signal": "praise",
+   "weight": 4,
+   "region": "japan"
+  },
+  {
+   "feature": "mini shoulder pouch for phone, keys, wallet",
+   "category": "storage",
+   "platform": "rakuten",
+   "source_url": "https://www.businessinsider.jp/article/294211/",
+   "evidence": "Shoulder pouch products let people carry phone with wallet and keys together.",
+   "signal": "want",
+   "weight": 3,
+   "region": "japan"
+  },
+  {
+   "feature": "card pocket inside flip case",
+   "category": "storage",
+   "platform": "rakuten",
+   "source_url": "https://www.businessinsider.jp/article/294211/",
+   "evidence": "Notebook cases advertised with inner card pocket and stand function.",
+   "signal": "praise",
+   "weight": 3,
+   "region": "japan"
+  },
+  {
+   "feature": "shoulder-strap case with card case",
+   "category": "storage",
+   "platform": "pinkoi",
+   "source_url": "https://en.pinkoi.com/product/zEUuxgCs",
+   "evidence": "Japanese brand ajew sells zip phone case with shoulder strap and card case for hands-free use, 10 colors.",
+   "signal": "praise",
+   "weight": 3,
+   "region": "japan"
+  },
+  {
+   "feature": "hands-free shoulder strap not childish metallic style",
+   "category": "aesthetic_personal",
+   "platform": "pinkoi",
+   "source_url": "https://en.pinkoi.com/product/78GteMcT",
+   "evidence": "Listing pitches metallic strap case as sophisticated, not childish.",
+   "signal": "idea",
+   "weight": 2,
+   "region": "japan"
+  },
+  {
+   "feature": "deco-den decoration, rhinestones, charms",
+   "category": "aesthetic_personal",
+   "platform": "blog_review",
+   "source_url": "https://www.trendhunter.com/trends/glamorising-mobile-phones-japanese-art-of-decoration",
+   "evidence": "Japanese 'deco-den' bling decoration drew media attention and spiked demand for blinged phones.",
+   "signal": "want",
+   "weight": 4,
+   "region": "japan"
+  },
+  {
+   "feature": "phone straps and dangling charms",
+   "category": "aesthetic_personal",
+   "platform": "blog_review",
+   "source_url": "https://Www.Wikipedia.org/wiki/Phone_strap",
+   "evidence": "Phone charms originated in Japan; flip-phone era youth decorated with straps, plushies, rhinestone stickers.",
+   "signal": "praise",
+   "weight": 3,
+   "region": "japan"
+  },
+  {
+   "feature": "character shoulder pouch (Sanrio)",
+   "category": "aesthetic_personal",
+   "platform": "retail",
+   "source_url": "https://japan-figure.com/products/sanrio-kerokerokeroppi-smartphone-shoulder-for-a-happy-life",
+   "evidence": "Sanrio character smartphone shoulder pouch with adjustable strap sold in Japan.",
+   "signal": "want",
+   "weight": 2,
+   "region": "japan"
+  },
+  {
+   "feature": "IC card interference-blocking sheet",
+   "category": "tech_smart",
+   "platform": "retail",
+   "source_url": "https://www.superdelivery.com/en/r/pd_p/13610830",
+   "evidence": "Japanese Coverary cases include magnetic interference prevention sheet so IC card works behind phone case.",
+   "signal": "want",
+   "weight": 4,
+   "region": "japan"
+  },
+  {
+   "feature": "sliding window pass case for IC card",
+   "category": "storage",
+   "platform": "retail",
+   "source_url": "https://www.superdelivery.com/en/r/pd_p/13610830",
+   "evidence": "Suica pass case has slit window to slide card out and snap closure; designed for frequently used cards.",
+   "signal": "praise",
+   "weight": 2,
+   "region": "japan"
+  },
+  {
+   "feature": "griptok / foldable finger grip",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://creatrip.com/en/blog/12155",
+   "evidence": "Collapsible grip on phone back lets two fingers slot through for one-handed use; popular in Korea.",
+   "signal": "praise",
+   "weight": 5,
+   "region": "korea"
+  },
+  {
+   "feature": "custom printed griptok (idol face)",
+   "category": "aesthetic_personal",
+   "platform": "blog_review",
+   "source_url": "https://creatrip.com/en/blog/12155",
+   "evidence": "Fans personalize griptoks, e.g. IU posting mirror selfie with griptok of her face.",
+   "signal": "want",
+   "weight": 3,
+   "region": "korea"
+  },
+  {
+   "feature": "magnetic mirror tok with stand",
+   "category": "stand_mount",
+   "platform": "samsung",
+   "source_url": "https://www.samsung.com/hk_en/mobile-accessories/magnet-mirror-tok-gray-gp-tou026hibjw/",
+   "evidence": "Samsung tok combines dual-sided mirror, magnet grip and hands-free stand in one.",
+   "signal": "want",
+   "weight": 4,
+   "region": "korea"
+  },
+  {
+   "feature": "magnetic attach card wallet/power bank/grip",
+   "category": "tech_smart",
+   "platform": "blog_review",
+   "source_url": "https://www.seoulz.com/korea-phone-accessories/",
+   "evidence": "Korean commentary: card wallets, power banks and grips now attach magnetically instead of adhesive.",
+   "signal": "want",
+   "weight": 4,
+   "region": "korea"
+  },
+  {
+   "feature": "card slide pocket case",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://www.globalsources.com/knowledge/gallery-view-flip-mobile-phone-cases-offer-protection-user-convenience/",
+   "evidence": "Card-slide cases common in Korea; some double as card holder.",
+   "signal": "praise",
+   "weight": 4,
+   "region": "korea"
+  },
+  {
+   "feature": "flip case with mirror and coin pocket",
+   "category": "tools_utility",
+   "platform": "supplier",
+   "source_url": "https://www.globalsources.com/knowledge/gallery-view-flip-mobile-phone-cases-offer-protection-user-convenience/",
+   "evidence": "Flip cases sold with enclosed mirror and extra pocket for coins.",
+   "signal": "want",
+   "weight": 2,
+   "region": "korea"
+  },
+  {
+   "feature": "transparent case as photocard display frame",
+   "category": "aesthetic_personal",
+   "platform": "blog_review",
+   "source_url": "https://www.seoulz.com/korea-phone-accessories/",
+   "evidence": "Clear cases in Korea often used as display frames for photocards (K-pop fandom).",
+   "signal": "want",
+   "weight": 5,
+   "region": "korea"
+  },
+  {
+   "feature": "layered grips, charms, straps, printed inserts",
+   "category": "aesthetic_personal",
+   "platform": "blog_review",
+   "source_url": "https://www.seoulz.com/korea-phone-accessories/",
+   "evidence": "Korean phone accessories layer grips, charms, straps, magnets and inserts over the glass; inserts start about 850 won.",
+   "signal": "want",
+   "weight": 4,
+   "region": "korea"
+  },
+  {
+   "feature": "shock-absorbing protection priority",
+   "category": "protection",
+   "platform": "supplier",
+   "source_url": "https://www.globalsources.com/STM/article/gallery-view-shock-absorbing-phone-cases-priority-in-south-korea/",
+   "evidence": "Article title indicates shock-absorbing cases are a priority in South Korea (body not read).",
+   "signal": "want",
+   "weight": 2,
+   "region": "korea"
+  },
+  {
+   "feature": "MagSafe grip-band card wallet case",
+   "category": "storage",
+   "platform": "gmarket",
+   "source_url": "https://item.gmarket.co.kr/Item?goodsCode=2192243687",
+   "evidence": "Detachable band grip card-wallet MagSafe case with stand rated 4.6 with 80 reviews.",
+   "signal": "praise",
+   "weight": 3,
+   "region": "korea"
+  },
+  {
+   "feature": "band grip card pouch case",
+   "category": "grip_carry",
+   "platform": "gmarket",
+   "source_url": "https://item.gmarket.co.kr/Item?goodsCode=1942936624",
+   "evidence": "Band-grip phone case with card storage pouch rated 4.5, 39 reviews.",
+   "signal": "praise",
+   "weight": 2,
+   "region": "korea"
+  },
+  {
+   "feature": "card display via transparent MagSafe frame wallet",
+   "category": "aesthetic_personal",
+   "platform": "blog_review",
+   "source_url": "https://extrememanual.net/46248",
+   "evidence": "Reviewer liked that card design shows through, acting as design element; metal card fit was key concern.",
+   "signal": "praise",
+   "weight": 3,
+   "region": "korea"
+  },
+  {
+   "feature": "magnet flap may damage cards",
+   "category": "storage",
+   "platform": "retail",
+   "source_url": "https://prod.danawa.com/info/?pcode=3094937",
+   "evidence": "Danawa warns diary-style wallet cases with magnetic closures may damage credit cards.",
+   "signal": "complaint",
+   "weight": 3,
+   "region": "korea"
+  },
+  {
+   "feature": "tight fixed card slot, secure hold",
+   "category": "storage",
+   "platform": "retail",
+   "source_url": "https://www.11st.co.kr/products/6315047311",
+   "evidence": "Review of card-slot case said back fits fully and card stays secure.",
+   "signal": "praise",
+   "weight": 2,
+   "region": "korea"
+  },
+  {
+   "feature": "thin jelly case with 1-2 card slots",
+   "category": "storage",
+   "platform": "retail",
+   "source_url": "https://www.11st.co.kr/products/592824507",
+   "evidence": "Slim jelly/hard cases with one or two card slots sold around 7,000 won.",
+   "signal": "want",
+   "weight": 2,
+   "region": "korea"
+  },
+  {
+   "feature": "thin thin-cord wrist lanyard not blocking charging",
+   "category": "grip_carry",
+   "platform": "vocus",
+   "source_url": "https://vocus.cc/article/69da3514fd89780001de4208",
+   "evidence": "Review: integrated wrist lanyard with thin connector does not interfere with charging and is soft on phone.",
+   "signal": "praise",
+   "weight": 3,
+   "region": "china"
+  },
+  {
+   "feature": "thin elegant lanyard cord",
+   "category": "grip_carry",
+   "platform": "douyin",
+   "source_url": "https://www.zhihu.com/tardis/jm/art/2012251893083165979",
+   "evidence": "Commenters disliked thick cords that spoil looks and liked a thin, sturdy one.",
+   "signal": "complaint",
+   "weight": 3,
+   "region": "china"
+  },
+  {
+   "feature": "lanyard comfort: cord width and clip thickness",
+   "category": "grip_carry",
+   "platform": "vocus",
+   "source_url": "https://vocus.cc/article/69da3514fd89780001de4208",
+   "evidence": "Taiwan review: cord width affects neck/shoulder strain; clip thickness can push the phone off the case.",
+   "signal": "complaint",
+   "weight": 3,
+   "region": "china"
+  },
+  {
+   "feature": "dual-orientation built-in stand",
+   "category": "stand_mount",
+   "platform": "zhihu",
+   "source_url": "https://www.zhihu.com/tardis/jm/art/2012251893083165979",
+   "evidence": "Zhihu post: case with landscape and portrait stand removes need for separate phone stand.",
+   "signal": "praise",
+   "weight": 4,
+   "region": "china"
+  },
+  {
+   "feature": "double-stand case",
+   "category": "stand_mount",
+   "platform": "douyin",
+   "source_url": "https://www.douyin.com/video/7649575437023191734",
+   "evidence": "Many Douyin listings headline 'double stand' phone cases as a selling point.",
+   "signal": "want",
+   "weight": 3,
+   "region": "china"
+  },
+  {
+   "feature": "stand plus lanyard combo, pretty design",
+   "category": "aesthetic_personal",
+   "platform": "zhihu",
+   "source_url": "https://www.zhihu.com/tardis/jm/art/2012251893083165979",
+   "evidence": "A pink case post praised combining looks with stand and lanyard functions.",
+   "signal": "praise",
+   "weight": 3,
+   "region": "china"
+  },
+  {
+   "feature": "phone charms / hang-anything culture",
+   "category": "aesthetic_personal",
+   "platform": "xiaohongshu",
+   "source_url": "https://eu.36kr.com/en/p/3906025197770117",
+   "evidence": "Xiaohongshu users decorate tech with crystals, charms, stickers, beads; 'everything can be hung' tag passed 100M views.",
+   "signal": "want",
+   "weight": 5,
+   "region": "china"
+  },
+  {
+   "feature": "frequently swappable cases as cheap pleasure",
+   "category": "aesthetic_personal",
+   "platform": "news",
+   "source_url": "https://globaltimes.cn/page/202407/1316524.shtml",
+   "evidence": "Young Chinese keep phones for years and change cases often instead of upgrading.",
+   "signal": "want",
+   "weight": 3,
+   "region": "china"
+  },
+  {
+   "feature": "women want design, men want function",
+   "category": "aesthetic_personal",
+   "platform": "news",
+   "source_url": "https://www.bjreview.com/Lifestyle/202309/t20230922_800343005.html",
+   "evidence": "Beijing Review: those who spend time designing cases for fun are women; men choose functional features.",
+   "signal": "idea",
+   "weight": 2,
+   "region": "china"
+  },
+  {
+   "feature": "crossbody lanyard case",
+   "category": "grip_carry",
+   "platform": "lazada",
+   "source_url": "https://www.lazada.sg/product-reviews/?item_id=3566789209",
+   "evidence": "Adjustable anti-lost wrist/neck crossbody lanyard with pad sold widely; reviewed on Lazada Singapore.",
+   "signal": "want",
+   "weight": 3,
+   "region": "sea"
+  },
+  {
+   "feature": "MagSafe / magnetic compatibility",
+   "category": "tech_smart",
+   "platform": "shopee",
+   "source_url": "https://blog.shopdora.com/en/page/reference-for-selecting-mobile-phone-accessories",
+   "evidence": "Shopee Q4 2025 data lists MagSafe/magnetic cases among hot-selling accessory types.",
+   "signal": "want",
+   "weight": 4,
+   "region": "sea"
+  },
+  {
+   "feature": "military-grade drop protection",
+   "category": "protection",
+   "platform": "blog_review",
+   "source_url": "https://ph.my-best.com/17211",
+   "evidence": "Philippine buying guide: cases marketed with military-grade drop protection, slim shock-resistant design.",
+   "signal": "want",
+   "weight": 4,
+   "region": "sea"
+  },
+  {
+   "feature": "anti-yellowing clear case",
+   "category": "aesthetic_personal",
+   "platform": "blog_review",
+   "source_url": "https://ph.my-best.com/17211",
+   "evidence": "Anti-yellowing materials among marketed features of Philippine cases.",
+   "signal": "want",
+   "weight": 3,
+   "region": "sea"
+  },
+  {
+   "feature": "clear shockproof MagSafe case",
+   "category": "protection",
+   "platform": "shopee",
+   "source_url": "https://shopee.com.my/blog/tag/iphone-17/",
+   "evidence": "Shopee Malaysia roundup of best iPhone 17 cases emphasizes MagSafe, clear and shockproof options.",
+   "signal": "want",
+   "weight": 3,
+   "region": "sea"
+  },
+  {
+   "feature": "budget-friendly cases",
+   "category": "other",
+   "platform": "shopee",
+   "source_url": "https://blog.shopdora.com/en/page/reference-for-selecting-mobile-phone-accessories",
+   "evidence": "Shopee data: iPhone leads all markets, Infinix second in Philippines, implying demand for low-cost cases for many models.",
+   "signal": "idea",
+   "weight": 2,
+   "region": "sea"
+  },
+  {
+   "feature": "flip cover resurgence among professionals",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://macmerise.com/blogs/merchandise-news/the-comeback-of-flip-covers-and-kickstand-cases-among-professionals",
+   "evidence": "Indian brand claims flip covers and kickstand cases are resurging for protection, function and style among fast-paced workers.",
+   "signal": "praise",
+   "weight": 3,
+   "region": "india"
+  },
+  {
+   "feature": "3 card slots plus side cash pouch",
+   "category": "storage",
+   "platform": "flipkart",
+   "source_url": "https://www.flipkart.com/unistuff-flip-cover-infinix-hot-10/p/itmeed8c82bbbcf3",
+   "evidence": "Flipkart listing: flip cover with 3 credit/debit card slots and a side money/voucher pouch.",
+   "signal": "want",
+   "weight": 4,
+   "region": "india"
+  },
+  {
+   "feature": "holds bus pass / transit pass in cover",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://macmerise.com/blogs/merchandise-news/the-comeback-of-flip-covers-and-kickstand-cases-among-professionals",
+   "evidence": "Kickstand-style cover holds bus pass or card and props for video calls.",
+   "signal": "praise",
+   "weight": 3,
+   "region": "india"
+  },
+  {
+   "feature": "very cheap flip covers",
+   "category": "other",
+   "platform": "flipkart",
+   "source_url": "https://www.flipkart.com/scampy-flip-cover-mi-redmi-note-7/p/itmf555e84b4292b",
+   "evidence": "Redmi Note 7 flip cover sells at 198 rupees (list 799); Croma flip covers from about 104 rupees.",
+   "signal": "praise",
+   "weight": 3,
+   "region": "india"
+  },
+  {
+   "feature": "scratch/drop protection flip covers",
+   "category": "protection",
+   "platform": "croma",
+   "source_url": "https://www.croma.com/l/phone-flip-cover.html",
+   "evidence": "Croma touts comprehensive protection against scratches, drops and wear for flip covers.",
+   "signal": "praise",
+   "weight": 3,
+   "region": "india"
+  },
+  {
+   "feature": "replace separate wallet with phone-case slot",
+   "category": "storage",
+   "platform": "croma",
+   "source_url": "https://croma.com/samsung-smart-view-flip-case-for-galaxy-a35-attached-wallet-white-/p/305782",
+   "evidence": "Samsung flip case slot holds ID, credit card or transit pass, reducing need for a wallet.",
+   "signal": "praise",
+   "weight": 3,
+   "region": "india"
+  },
+  {
+   "feature": "phone chain / necklace as fashion accessory",
+   "category": "grip_carry",
+   "platform": "blog_review",
+   "source_url": "https://www.t-online.de/ratgeber/id_84642136/handyketten-fuer-smartphones-modisches-und-praktisches-necklace.html",
+   "evidence": "t-online guide calls wearing the phone on a cord a current trend, from fashion mags and Instagram.",
+   "signal": "want",
+   "weight": 4,
+   "region": "europe"
+  },
+  {
+   "feature": "back pouch for two cards and cash with snap",
+   "category": "storage",
+   "platform": "blog_review",
+   "source_url": "https://www.t-online.de/ratgeber/id_84642136/handyketten-fuer-smartphones-modisches-und-praktisches-necklace.html",
+   "evidence": "Case with snap-closure back pocket holding two cards and bills described in German guide.",
+   "signal": "want",
+   "weight": 3,
+   "region": "europe"
+  },
+  {
+   "feature": "leather crossbody case with card slots",
+   "category": "storage",
+   "platform": "otto",
+   "source_url": "https://www.otto.de/technik/zubehoer/huellen/smartphone-huellen/handyketten",
+   "evidence": "Otto/eBay list leather Handykette cases with card compartments from about 15-18 euros.",
+   "signal": "want",
+   "weight": 3,
+   "region": "europe"
+  },
+  {
+   "feature": "universal add-on phone chain/wrist strap",
+   "category": "grip_carry",
+   "platform": "kaufland",
+   "source_url": "https://www.kaufland.de/product/501719302/",
+   "evidence": "Wrist chain works with almost any case with closed bottom; Lidl sells one for 3.99 euro.",
+   "signal": "want",
+   "weight": 3,
+   "region": "europe"
+  },
+  {
+   "feature": "bubble 3D tactile cases and character charms",
+   "category": "aesthetic_personal",
+   "platform": "alibaba",
+   "source_url": "https://electronics.alibaba.com/product/japan-phone-case",
+   "evidence": "Sourcing page claims 2026 trends led by tactile 3D bubble cases and character charms; unsourced figure.",
+   "signal": "idea",
+   "weight": 1,
+   "region": "japan"
+  }
+ ]
+}
