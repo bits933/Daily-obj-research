@@ -14,15 +14,15 @@ vec3 snowTint(float l){ return clamp(vec3(
   l+l*(-.0971+l*(.6118+l*(-.6303+.1393*l)))),0.,1.); }
 
 bool march(vec3 ro, vec3 rd, out vec3 hit){
-  float t=(11.5-ro.z)/rd.z, t1=(BACK-ro.z)/rd.z; const int N=56; float dt=(t1-t)/float(N);
-  float prev=t;
-  for(int i=0;i<=N;i++){
-    vec3 p=ro+rd*t;
-    if(p.z<surf(p.xy)){
+  float t=(11.5-ro.z)/rd.z, t1=(BACK-ro.z)/rd.z, prev=t, k1=-1./rd.z;
+  for(int i=0;i<110;i++){
+    vec3 p=ro+rd*t; float gap=p.z-surf(p.xy);
+    if(gap<0.){
       float a=prev,b=t; for(int k=0;k<6;k++){ float m=.5*(a+b); vec3 q=ro+rd*m; if(q.z<surf(q.xy)) b=m; else a=m; }
       hit=ro+rd*b; return hit.z>BACK+.1;
     }
-    prev=t; t+=dt;
+    if(t>=t1) break;
+    prev=t; t=min(t+clamp(gap*.6,.06,.47)*k1,t1);   // short steps close to the surface, or a ray would jump over a thin corner
   }
   return false;
 }
@@ -125,17 +125,22 @@ void main(){
   if(uDebug==3){ vec2 q=toUv(hit.xy)*255.999, hi=floor(q), lo=floor(fract(q)*15.999); o=ok?vec4(hi/255.,(lo.x*16.+lo.y)/255.,1.):vec4(0.,0.,0.,1.); return; }
   if(ok){
     front=hit.z;
-    vec2 uv=toUv(hit.xy); vec4 h=texture(uH,uv), st=texture(uState,uv);
-    vec4 li=texture(uLight,uv); li/=max(li.a,.2);
+    // Water lying on the ice bends the view of what is under it.
+    vec3 wd=waterAt(hit.xy); float on=smoothstep(.02,.10,wd.x)*smoothstep(.02,.3,textureLod(uH,toUv(hit.xy),0.).b); 
+    if(on>0.){ vec3 t=refract(rd,normalize(vec3(-wd.yz,1.)),ETA); hit.xy+=on*(wd.x+.3)*t.xy/max(-t.z,.2); }
+    vec2 uv=toUv(hit.xy); float lod=max(0.,log2(uFrameFit.x/9.444/(uTexel*DOMAIN))); // fixed: at the outline an automatic level would pull in ice from far away
+    vec4 h=textureLod(uH,uv,lod), st=textureLod(uState,uv,lod);
+    vec4 li=textureLod(uLight,uv,max(0.,lod-1.)); li/=max(li.a,.2);
     vec2 e=vec2(uTexel*1.5*DOMAIN,0.);
     float S=h.a, wet=1.-(1.-.6*st.g)*(1.-smoothstep(.05,.6,S));
-    float ice=h.b*mix(.33,.56,st.g), Tr=exp(-ice*mix(1.,.45+1.9*texture(uBake,uv-vec2(0.,st.b*16./DOMAIN)).r,.85*st.g)/mix(.12,.36,wet))*step(.75,st.a);   // how much of the enamel shows through
+    float ice=h.b*mix(.33,.56,st.g), Tr=exp(-ice*mix(1.,.45+1.9*texture(uBake,uv-vec2(0.,st.b*16./DOMAIN)).r,.85*st.g)/mix(.12,.80,wet*wet))*step(.75,st.a);   // how much of the enamel shows through
     if(h.b<=.001) Tr=1.;
     vec3 below=vec3(0.);
     if(Tr>.01){
       vec3 n=vec3(0.,0.,1.);
       if(h.b<=.001){ float lo=hit.z-1.2; n=normalize(vec3(max(surf(hit.xy-e.xy),lo)-max(surf(hit.xy+e.xy),lo),max(surf(hit.xy-e.yx),lo)-max(surf(hit.xy+e.yx),lo),2.*e.x)); if(dot(n,-rd)<.05) n=normalize(n-rd*.3); }
-      below=tone(shadeEnamel(hit.xy,rd,n,li,ENAMEL)*uExposure);
+      vec2 wob=vec2(0.); if(h.b>.001){ float a=.7/DOMAIN; wob=vec2(bspline(uH,uv+vec2(a,0),2.).r-bspline(uH,uv-vec2(a,0),2.).r,bspline(uH,uv+vec2(0,a),2.).r-bspline(uH,uv-vec2(0,a),2.).r)*min(h.b,2.)*.35; } // clear ice bends what is under it
+      below=tone(shadeEnamel(hit.xy+wob,rd,n,li,ENAMEL)*uExposure);
     }
     if(h.b>.001){
       vec3 nd; float l=shadeSnow(hit,h,st,nd)*uExposure;
@@ -143,8 +148,18 @@ void main(){
       c*=mix(vec3(1.),vec3(.83,.87,.90),wet);                       // water fills the pores: less scattering, darker and bluer
       float gl=wet*wet;                                            // and a glossy skin
       if(gl>.01){ vec3 n=normalize(vec3(nd.xy/nd.z*.75,1.)); float F=.02+.6*pow(1.-sat(dot(n,-rd)),5.); c+=(1.-c)*tone(studio(reflect(rd,n),mix(.9,.16,gl))*F*(.05+.75*gl)*uExposure*(.25+.75*li.b)); }
-      c+=(1.-c)*.62*glints(hit.xy-vec2(0.,st.b*16.),nd,rd)*smoothstep(.04,.35,st.g+.5*S)*li.b;
+      c+=(1.-c)*.62*glints(hit.xy-vec2(0.,st.b*16.),nd,rd)*smoothstep(.04,.35,st.g+.5*S)*li.b*(1.-.85*smoothstep(.12,.6,st.g)); // a film of water puts the grains out
       col=mix(c,below*mix(vec3(1.),vec3(.80,.90,.96),.7),Tr);
+      // The film of water: a smooth skin over the grains that mirrors the softbox, and turns the ice under it to glass.
+      float film=smoothstep(.12,.75,st.g)*step(.3,st.a);
+      if(film+on>.01){
+        float a=.55/DOMAIN; vec2 g1=vec2(bspline(uH,uv-vec2(a,0),2.6).r-bspline(uH,uv+vec2(a,0),2.6).r,bspline(uH,uv-vec2(0,a),2.6).r-bspline(uH,uv+vec2(0,a),2.6).r)/1.1;
+        float m=.32/DOMAIN; vec2 lump=vec2(bspline(uH,uv-vec2(m,0),1.6).g-bspline(uH,uv+vec2(m,0),1.6).g,bspline(uH,uv-vec2(0,m),1.6).g-bspline(uH,uv+vec2(0,m),1.6).g)/.64; vec3 nf=normalize(vec3(mix(clamp(g1,-2.,2.)+1.1*lump,-wd.yz,on),1.));
+        float cs=sat(dot(nf,-rd)), F=mix(.045,.02,on)+.95*pow(1.-max(cs,.15),5.), vis=.15+.85*li.b;
+        col=mix(col,col*mix(vec3(.62,.70,.76),vec3(1.04),smoothstep(.15,.75,dot(col,vec3(.333)))),film*.8); // glassy: deeper shadows, less milk
+        col=mix(col,col*mix(.72,1.25,smoothstep(-.5,.7,nf.y))*mix(vec3(1.),vec3(.93,.98,1.02),.7),on);  // light gathers in the lower half of a drop
+        col+=(1.-col)*tone(studio(reflect(rd,nf),mix(.17,.0,on))*F*uExposure*vis)*max(film*.9,on);
+      }
       // Drops resting against a thin edge of snow stand in front of it.
       col=mix(below,col,smoothstep(0.,.10,h.b+.02));
     } else col=below;

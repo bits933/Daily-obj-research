@@ -98,8 +98,9 @@ function createDrops(opts = {}) {
   const wetAt = (px, py) => { const w = bil(resid, RN, px, py) / wetRef; return w > 1 ? 1 : w; };
 
   // ---- film (water that has arrived but not beaded yet), on the env grid ---
-  let film = null, thr = null, fn = 0;
+  let film = null, thr = null, fn = 0, skin = null, thrS = null; // skin: melt water on the face of the ice, waiting to bead
   const absorbed = { grid: null };
+  const newSkin = () => 0.25 + 3.2 * rnd() ** 2; // beads start at few places; elsewhere the film trickles on
   const newThr = () => Math.min(0.9, Math.max(0.0035, logn(0.028, 1.05)));
 
   // ---- spatial hash --------------------------------------------------------
@@ -209,9 +210,11 @@ function createDrops(opts = {}) {
     dt = Math.min(dt, 0.05); time += dt; nseg = 0; sdf = env.sdf;
     const N = env.n, cell = env.cell, ice = env.ice, src = env.source, heat = env.heat ?? 0, freeze = env.freeze ?? 0;
     const gx = env.gravity ? env.gravity[0] : 0, gy = env.gravity ? env.gravity[1] : 9810, G = Math.hypot(gx, gy) || 1e-6, gdx = gx / G, gdy = gy / G, gAng = Math.atan2(gdx, gdy);
-    if (fn !== N) { fn = N; film = new Float32Array(N * N); thr = new Float32Array(N * N); absorbed.grid = new Float32Array(N * N); for (let i = 0; i < thr.length; i++) thr[i] = newThr(); }
+    if (fn !== N) { fn = N; film = new Float32Array(N * N); thr = new Float32Array(N * N); absorbed.grid = new Float32Array(N * N); for (let i = 0; i < thr.length; i++) thr[i] = newThr(); skin = new Float32Array(N * N); thrS = Float32Array.from(thr, () => rnd() < 0.045 ? newSkin() : 0); }
     absorbed.grid.fill(0);
-    const iceAt = (px, py) => { const i = (px / cell) | 0, j = (py / cell) | 0; return i < 0 || j < 0 || i >= N || j >= N ? 0 : ice[j * N + i]; };
+    const wet = env.wet, top = env.top; // wet ice does not stop a drop: it runs over it
+    const wetIce = (px, py) => { if (!wet) return 0; const i = (px / cell) | 0, j = (py / cell) | 0; return i < 0 || j < 0 || i >= N || j >= N ? 0 : wet[j * N + i]; };
+    const iceAt = (px, py) => { if (wetIce(px, py) > 0.3) return 0; const i = (px / cell) | 0, j = (py / cell) | 0; return i < 0 || j < 0 || i >= N || j >= N ? 0 : ice[j * N + i]; };
     const evapK = 8.6e-4 * (0.6 + 16 * heat * heat); // mm^3/s per mm of radius (diffusion-limited)
     rebuild();
 
@@ -236,6 +239,19 @@ function createDrops(opts = {}) {
         if (b >= 0) { film[c] = 0; thr[c] = newThr(); as[b] = 1 + 0.6 * rnd() * rnd(); }
       }
     }
+    if (top) for (let k = 0; k < n; k++) { // drops drink the film they sit on
+      if (!alive[k] || st[k] > RUN) continue; const R = r[k] + 0.4, x0 = Math.max(0, ((x[k] - R) / cell) | 0), x1 = Math.min(N - 1, ((x[k] + R) / cell) | 0), y0 = Math.max(0, ((y[k] - R) / cell) | 0), y1 = Math.min(N - 1, ((y[k] + R) / cell) | 0);
+      for (let b = y0; b <= y1; b++) for (let a = x0; a <= x1; a++) { const c = b * N + a, q = skin[c] * Math.min(1, dt / 0.08); if (q > 0) { skin[c] -= q; V[k] += q; } }
+    }
+    if (top) for (let c = 0; c < top.length; c++) {
+      const q = top[c] * dt; if (q > 0) { skin[c] += q; led.sourced += q; }
+      if (skin[c] <= 0) continue;
+      if (!thrS[c]) { const m = skin[c] * Math.min(1, dt / 0.12); skin[c] -= m; const t = c + N + (rnd() < 0.25 ? -1 : rnd() < 0.33 ? 1 : 0); if (t < top.length) skin[t] += m; else film[c] += m; continue; }
+      if (skin[c] > thrS[c] * crowd) {
+        const i = c % N, px = (i + rnd()) * cell, py = ((c - i) / N + rnd()) * cell; if (sdf(px, py) > -0.6) { film[c] += skin[c]; skin[c] = 0; continue; }
+        const b = add(px, py, skin[c]); if (b >= 0) { skin[c] = 0; thrS[c] = newSkin(); as[b] = 1 + 0.5 * rnd() * rnd(); }
+      }
+    }
     // residual film dries
     { const e = evapK * 0.035 * RC * RC * dt; for (let c = 0; c < resid.length; c++) if (resid[c] > 0) { const q = Math.min(resid[c], e + resid[c] * dt * 0.05); resid[c] -= q; led.evaporated += q; } }
 
@@ -250,7 +266,7 @@ function createDrops(opts = {}) {
       wph[i] += dt * Math.min(95, 2.6 * Math.sqrt(P.gamma / V[i])); wob[i] *= Math.exp(-dt / 0.11);
       drainLobes(i, dt); relaxFoot(i, dt);
       const s = st[i];
-      if (s === RUN) { run(i, dt, G, gAng, iceAt, cell, N); continue; }
+      if (s === RUN) { run(i, dt, G, gAng, iceAt, cell, N, wetIce); continue; }
       if (s >= RIM) { rim(i, dt, G, gdx, gdy); continue; }
       // --- pinned ---
       if (kx[i] || ky[i]) {
@@ -271,7 +287,7 @@ function createDrops(opts = {}) {
         const q = Math.min(V[i], dt * (0.6 + 3.0 * V[i]) * (up ? 0.3 : 1)), c = Math.min(N - 1, ((y[i] + R) / cell) | 0) * N + Math.min(N - 1, Math.max(0, (x[i] / cell) | 0));
         V[i] -= q; led.absorbed += q; absorbed.grid[c] += q; continue;
       }
-      const w = 2 * Math.cbrt(V[i] / gM), wet = wetAt(x[i] + gdx * R, y[i] + gdy * R), load = G * V[i] / (Cs * w * fs[i] * (1 - 0.22 * wet) * (up ? 1.12 : 1));
+      const w = 2 * Math.cbrt(V[i] / gM), wet = wetAt(x[i] + gdx * R, y[i] + gdy * R), load = G * V[i] / (Cs * w * fs[i] * (wetIce(x[i], y[i]) > 0.3 ? 0.55 : 1) * (1 - 0.22 * wet) * (up ? 1.12 : 1));
       sk[i] += (Math.min(1, load) * 0.75 - sk[i]) * (1 - Math.exp(-dt / 0.06));
       if (R > 0.4 && sdf(x[i] + gdx * R * 0.9, y[i] + gdy * R * 0.9) > -0.1) { sdNormal(x[i], y[i]); if (nrm[0] * gdx + nrm[1] * gdy > 0.2) { toRim(i); continue; } }
       if (load > 1) startRun(i, G, up);
@@ -309,12 +325,12 @@ function createDrops(opts = {}) {
   }
 
   // ---- a sliding drop --------------------------------------------------------------------------
-  function run(i, dt, G, gAng, iceAt, cell, N) {
+  function run(i, dt, G, gAng, iceAt, cell, N, wetIce) {
     const sub = Math.min(12, Math.max(1, Math.ceil(U[i] * dt / Math.min(0.7, 0.5 * r[i] + 0.1)))), h = dt / sub;
     let sx = x[i], sy = y[i];
     for (let s = 0; s < sub; s++) {
       const w = 2 * Math.cbrt(V[i] / gM), R = r[i], sn = Math.sin(hd[i]), cs = Math.cos(hd[i]);
-      const p = pinAt(x[i] + sn * R * 0.7, y[i] + cs * R * 0.7), wet = wetAt(x[i] + sn * R, y[i] + cs * R);
+      const p = pinAt(x[i] + sn * R * 0.7, y[i] + cs * R * 0.7) * (wetIce(x[i], y[i]) > 0.3 ? 0.55 : 1), wet = wetAt(x[i] + sn * R, y[i] + cs * R);
       const Fk = P.kin * Cs * w * p * (1 - 0.35 * wet), drive = G * V[i] * Math.cos(hd[i] - gAng);
       U[i] = Math.max(0, (U[i] + h * (drive - Fk) / V[i]) / (1 + h * P.beta * w * P.nu / V[i]));
       if (U[i] < 1.5 && G * V[i] < Cs * w * p * (1 - 0.22 * wet)) { stopRun(i, p); break; }
@@ -439,7 +455,7 @@ if (S > 0.02) put(x[i] + nx * o, y[i] + ny * o, belly * (0.78 + 0.18 * ext) * w,
     return { data: prim, count: np, stride: PS };
   }
   const volumeOnSurface = () => { let v = 0; for (let i = 0; i < n; i++) if (alive[i]) v += V[i] + tVol[i]; return v; };
-  const volumeFilm = () => { let v = 0; if (film) for (let i = 0; i < film.length; i++) v += film[i]; for (let i = 0; i < resid.length; i++) v += resid[i]; return v; };
+  const volumeFilm = () => { let v = 0; if (film) for (let i = 0; i < film.length; i++) v += film[i] + skin[i]; for (let i = 0; i < resid.length; i++) v += resid[i]; return v; };
   return {
     step, primitives, trails: () => ({ data: segs, count: nseg, stride: 6 }), falling: () => falls, wetness: { grid: resid, n: RN, ref: wetRef }, absorbedGrid: () => absorbed.grid,
     addDrop: (px, py, vol) => { led.sourced += vol; return add(px, py, vol); }, get count() { return n; }, moving() { for (let i = 0; i < n; i++) if (alive[i] && (st[i] === RUN || st[i] === NECK)) return true; return falls.length > 0; }, get time() { return time; }, ledger: led, stats, volumeOnSurface, volumeFilm, tate, Vcrit,

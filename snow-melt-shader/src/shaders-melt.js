@@ -226,7 +226,9 @@ const FS_MELT_OUT = GLSL_COMMON + `
 uniform sampler2D uStat, uS0, uS1; out vec4 o;
 void main(){ ivec2 i=ivec2(gl_FragCoord.xy); vec4 s=texelFetch(uStat,i,0), a=texelFetch(uS0,i,0), b=texelFetch(uS1,i,0);
   float rs=mix(s.r,max(s.r,560.),a.a), cap=a.r*(1000./rs-1000./917.);
-  o=vec4(a.r*1000./rs, sat(a.g/max(cap,1e-3)), a.a, b.a); }`;
+  // The surface melts first: a thin film of water lies on it long before the pores fill, and is gone when it freezes.
+  float film=smoothstep(.01,.13,(s.g-a.r)/max(s.g,.05))*smoothstep(-1.2,-.1,a.b)*step(.03,a.r);
+  o=vec4(a.r*1000./rs, max(sat(a.g/max(cap,1e-3)), film), a.a, b.a); }`;
 // Coarse copy for the drop solver: r runoff so far (mm3 per cell), g mean ice (mm water), b plate temperature, a snow cover 0..1
 const FS_GATHER = GLSL_COMMON + `
 uniform sampler2D uS0, uS1, uS2; out vec4 o;

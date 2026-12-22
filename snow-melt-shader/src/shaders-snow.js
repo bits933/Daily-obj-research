@@ -258,19 +258,23 @@ void main(){
   float T=m.r+(T0-Ts)*mix(1.,.3,m.b)*smoothstep(0.,.5,left);
   float slush=texture(uBake,us).r-.30;                      // grains round off and stand out as the snow gets old and wet
   float grain=d.g*mix(1.,.42,m.b)*(1.-.40*smoothstep(.1,.7,m.g)) + slush*smoothstep(.05,.6,m.b)*.55;
-  if(here.a<.75&&here.a>.25){                               // the overhang has no enamel behind it: it wears back from the outside
+  // The sheer side wall of the badge belongs to the same piece of snow: over it the two surfaces blend (w), or a thin fin stands up at the seam.
+  vec2 p=toMm(vUv); float sd=sdPlate(p), b0=here.b, Tin=T, gin=grain, w=here.a>=.75&&sd<.6?smoothstep(-1.1,-.45,sd):0.;
+  if((here.a<.75&&here.a>.25)||w>0.){                               // the overhang has no enamel behind it: it wears back from the outside
     // How far it still reaches follows from the snow left on the rim right beside it, so the edge recedes as one line.
-    vec2 p=toMm(vUv); float sd=sdPlate(p); vec2 nn=normalize(vec2(sdPlate(p+vec2(.5,0))-sdPlate(p-vec2(.5,0)),sdPlate(p+vec2(0,.5))-sdPlate(p-vec2(0,.5)))+1e-5);
+    vec2 nn=normalize(vec2(sdPlate(p+vec2(.5,0))-sdPlate(p-vec2(.5,0)),sdPlate(p+vec2(0,.5))-sdPlate(p-vec2(0,.5)))+1e-5);
     float f=0.; for(int i=0;i<3;i++){ vec2 q=toUv(p-nn*(sd+.8+1.1*float(i))); f+=min(bspline(uMelt,q,0.).r/max(bspline(uDry,q,3.).r+TB,.05),1.)/3.; }
-    float reach=mix(5.2*pow(f,2.2)-.5+1.6*(textureLod(uBake,vUv,4.6).r-.30)*sqrt(f),9.,smoothstep(.90,.985,f)), lip=sat(1.-(reach-sd)/1.6);
+    float reach=mix(5.2*pow(f,2.2)-.5+1.6*(textureLod(uBake,vUv,4.6).r-.30)*sqrt(f),9.,smoothstep(.90,.985,f)); reach-=1.4*smoothstep(.36,.12,f); float lip=sat(1.-(reach-sd)/1.6); // once the rim is nearly bare nothing clings to the side wall
     // Its fine relief goes first, so that no loose slivers stand up along the outline.
-    float gone=smoothstep(.02,.30,1.-f), top=mix(here.b+here.r+TB,bspline(uDry,vUv,3.).b+bspline(uDry,vUv,3.).r+TB-.4,gone);
-    T=top-BACK-10.*(1.-f)-3.*(1.-sqrt(1.-lip*lip)); if(sd>reach||top<BACK+1.5*gone) T=0.;
+    float gone=smoothstep(.01,.12,1.-f), top=mix(here.b+here.r+TB,bspline(uDry,vUv,3.).b+bspline(uDry,vUv,3.).r+TB-.4,gone);
+    T=top-BACK-10.*(1.-f)-3.*(1.-sqrt(1.-lip*lip)); T*=smoothstep(0.,.55,reach-sd)*mix(1.,smoothstep(.25,.44,bspline(uDry,vUv,3.).a),gone); if(sd>reach||top<BACK+1.5*gone) T=0.; // tapered, or a sheer edge shows the steps of the grid
     here.b=BACK; grain*=1.-.8*gone;
   }
+  float So=BACK+T; if(w>0.){ T=Tin; here.b=b0; grain=mix(gin,grain,w); }
   if(here.a<.25||(here.a>=.75&&m.r<.05)) T=0.;
-  bool bare=T<=0.||T+grain<=.02;
   float base=mix(here.b,min(bspline(uDry,vUv,2.5).b,here.b+T*.9),smoothstep(.3,1.,T)*smoothstep(.2,1.4,e)*step(.99,here.a)); // settling snow bridges the steps of the enamel
+  if(w>0.){ T=mix(T>0.?base+T:b0,max(So,b0),w)-b0; base=b0; }
+  bool bare=T<=0.||T+grain<=.02;
   if(here.a<.75&&bare) o=vec4(BACK-6.-ZB,0.,0.,0.);
   else if(bare) o=vec4(here.b-ZB,0.,0.,m.g);
   else o=vec4(base+T-ZB,grain,T,m.g);

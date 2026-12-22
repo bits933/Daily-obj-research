@@ -17,9 +17,9 @@ Open `index.html` in a browser. There is no build step and nothing to install.
 | `src/logo.js`, `src/sculpt.js` | Outlines, camera pose, and the relief data fitted to the reference photo |
 | `src/shaders-snow.js` | Builds the snow relief once, then rebuilds its surface from the melt state; computes light by horizon search |
 | `src/shaders-melt.js` | Melt model on a 512 × 512 grid: heat, ice, water held in the pores, run-off, settling, sliding, refreezing |
-| `src/drops.js` | Drop solver on the CPU: beading, pinning, running, trails, merging, hanging, pinching off |
+| `src/drops.js` | Drop solver on the CPU: beading on ice and enamel, pinning, running, trails, merging, hanging, pinching off |
 | `src/shaders-water.js` | Turns drops into a height field; refraction, caustics, reflections |
-| `src/shaders-view.js` | Final picture: scattering in snow, wet snow, enamel, drops |
+| `src/shaders-view.js` | Final picture: scattering in snow, the glassy film on melting ice, enamel, drops |
 | `src/main.js`, `src/app.js` | Runs the simulation; the dial, heat gun, clock and frame-rate control |
 
 The physics notes and stand-alone prototypes are in `research/`.
@@ -32,7 +32,7 @@ The physics notes and stand-alone prototypes are in `research/`.
 - **The snow and the R are traced from that photo**, so they can differ slightly from the official mark. The enamel star
   uses the proportions of the official one.
 - **The melt is a time lapse.** Energy, ice and water are tracked, but time is sped up and several coefficients were
-  tuned by eye. Only 45 % of the melt water is shown as drops, and drops move at 0.7 of real speed because the badge
+  tuned by eye. Only 58 % of the melt water is shown as drops (28 % at the edges of the ice, 30 % beading on its face), and drops move at 0.7 of real speed because the badge
   looks larger on screen than its modelled 10 cm.
 - **The research notes** quote sources read as search extracts, not full papers.
 

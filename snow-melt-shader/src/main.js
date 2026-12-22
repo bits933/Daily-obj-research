@@ -119,7 +119,9 @@ for (let j = 0; j < 128; j++) for (let i = 0; i < 128; i++) {
   cellKind[c] = Math.hypot(x - LOGO.mark.x, y - LOGO.mark.y) < LOGO.mark.r + 1 && d > .8 ? 3 : d < 0 ? 1 : d < 6 ? 2 : 0;
 }
 const env = { n: 128, cell: CELL, ice: new Float32Array(128 * 128), source: new Float32Array(128 * 128), sdf: edgeSd, gravity: [9810 * Math.sin(POSE.roll), 9810 * Math.cos(POSE.roll)], heat: 0 };
-const pendingWater = new Float32Array(128 * 128);
+const pendingWater = new Float32Array(128 * 128), pendingSkin = new Float32Array(128 * 128);
+env.wet = new Float32Array(128 * 128); env.top = new Float32Array(128 * 128);
+const iceStart = new Float32Array(128 * 128); let warm = false;
 const newDrops = () => createDrops({ domain: 120, seed: 5, maxDrops: small ? 1200 : 2200, killY: 400, phys: { kTrail: .55 } });
 let drops = newDrops(), prev = null;
 const total = { cover: 1, ice: 0, ice0: 0, rate: 0, runoff: 0, lost: 0 };
@@ -129,6 +131,9 @@ function onGather(d) { // coarse state read back from the GPU
     const o = c * 4, k = cellKind[c]; ice += d[o + 1]; run += d[o];
     const dv = prev ? d[o] - prev[o] : 0;
     if (dv > 0) { if (k === 1 || k === 2) pendingWater[c] += dv; else total.lost += dv; }
+    const loss = prev ? prev[o + 1] - d[o + 1] : 0; if (k === 1 && loss > 0 && d[o + 3] > .4) pendingSkin[c] += loss * CELL * CELL;
+    if (!prev) iceStart[c] = d[o + 1];
+    env.wet[c] = k === 1 && d[o + 3] > .4 && warm ? Math.min(1, Math.max(0, (iceStart[c] - d[o + 1]) / Math.max(iceStart[c], .05) * 9)) : 0;
     env.ice[c] = d[o + 3] > .4 && k ? Math.max(.1, d[o + 1] * 3) : 0;
     if (k === 1) { plate++; cover += d[o + 3]; }
     if (k === 1 && plateSd[c] > -3.4) { const a = angleOf[c]; ring[a] += d[o + 1]; if (!prev) ring0[a] += d[o + 1]; }
@@ -154,9 +159,9 @@ function gatherAsync() { // never waits for the GPU
 }
 // The badge is 10 cm wide but fills a screen about twice that size, so drops move as they would at the size they appear: time runs sqrt(2) slower.
 // The melt itself is a time lapse; only part of its water is shown as drops, or the plate would be a waterfall.
-const DROP_TIME = .7, SHOWN = .45;
+const DROP_TIME = .7, SHOWN = .28, SKIN = .30; // SKIN: share of the melting that beads on the face of the ice
 function dropStep(dial) {
-  for (let c = 0; c < pendingWater.length; c++) { const q = pendingWater[c] * .25; env.source[c] = q * SHOWN / (STEP * DROP_TIME); pendingWater[c] -= q; } // spread each read-back over a few steps
+  for (let c = 0; c < pendingWater.length; c++) { const q = pendingWater[c] * .25; env.source[c] = q * SHOWN / (STEP * DROP_TIME); pendingWater[c] -= q; const s = pendingSkin[c] * .25; env.top[c] = s * SKIN / (STEP * DROP_TIME); pendingSkin[c] -= s; } // spread each read-back over a few steps
   env.heat = Math.max(0, dial) / 100; env.freeze = Math.min(1, Math.max(0, -dial) / 12); drops.step(STEP * DROP_TIME, env);
   const a = drops.absorbedGrid(); if (a) for (let c = 0; c < a.length; c++) if (a[c] > 0) { soak[c] += a[c] / (CELL * CELL); soakDirty = true; }
 }
@@ -231,7 +236,7 @@ function draw(debug = 0) {
 }
 function reset() { // fresh snow
   const m = T.melt.write; G.pass(prog.init, m, { uStat: T.stat.tex[0] }); T.melt.swap();
-  pendingWater.fill(0); soak.fill(0); soakDirty = false; soakZero = true; rim.fill(0); drops = newDrops(); prev = null; epoch++; Object.assign(total, { cover: 1, rate: 0, lost: 0 }); view.adapt = 1; view.glow = [.55, .57, .60];
+  pendingWater.fill(0); pendingSkin.fill(0); env.wet.fill(0); soak.fill(0); soakDirty = false; soakZero = true; rim.fill(0); drops = newDrops(); prev = null; epoch++; Object.assign(total, { cover: 1, rate: 0, lost: 0 }); view.adapt = 1; view.glow = [.55, .57, .60];
   drawWater(); relight();
 }
 function settle(dt) { // the camera opens up a little as the white snow goes, as a photographer would
@@ -239,7 +244,7 @@ function settle(dt) { // the camera opens up a little as the white snow goes, as
   view.adapt += (1 + .30 * (1 - c) - view.adapt) * k; view.glow = view.glow.map((v, i) => v + (g[i] - v) * k);
 }
 let simFrame = 0;
-function simulate(dial, gun, sync) { meltStep(dial, gun); if (simFrame++ % 3 === 0) (sync ? gatherNow : gatherAsync)(); dropStep(dial); }
+function simulate(dial, gun, sync) { warm = dial > 0 || !!gun; meltStep(dial, gun); if (simFrame++ % 3 === 0) (sync ? gatherNow : gatherAsync)(); dropStep(dial); }
 // For scripts: run the model for some seconds without showing it.
 function advance(seconds, dial, gun) { const n = Math.round(seconds * 60); for (let i = 0; i < n; i++) { simulate(dial, gun, true); settle(STEP); } drawWater(); relight(); }
 
