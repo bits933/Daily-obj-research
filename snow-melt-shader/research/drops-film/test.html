@@ -1,0 +1,130 @@
+<!doctype html><meta charset="utf-8"><title>thin-film drops test</title>
+<style>html,body{margin:0;background:#2b3036;color:#cdd3da;font:12px system-ui}canvas{display:block;width:min(100vw,100vh);height:min(100vw,100vh);margin:auto}#i{position:fixed;left:10px;top:8px}</style>
+<canvas id="c"></canvas><div id="i"></div>
+<!-- Serve this folder over http (python3 -m http.server) and open test.html
+     ?n=512&sub=20&view=x,y,w (mm)&res=1000&heat=1&seed=130&half=1&manual=1&drops=x,y,width;... -->
+<script type="module">
+import { Film } from './film.js';
+const Q = new URLSearchParams(location.search), num = (k, d) => Q.has(k) ? +Q.get(k) : d;
+const res = num('res', 1000), c = document.getElementById('c'); c.width = c.height = res;
+const gl = c.getContext('webgl2', { antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
+const opts = { N: num('n', 512), substeps: num('sub', 20), halfFloat: !!num('half', 0) };
+for (const k of ['timeScale','nu','h0','nuLat','alpha','hcap','nrm','W','D','noiseD','noiseW','eps','Wair']) if (Q.has(k)) opts[k] = +Q.get(k);
+const film = new Film(gl, opts);
+const VS = `#version 300 es
+void main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.-1.,0.,1.);}`;
+const NO = `float h1(ivec2 p,int s){uint n=uint(p.x&1023)*1597334673u^uint(p.y&1023)*3812015801u^uint(s)*2798796415u;n=(n^(n>>15))*2246822519u;n=(n^(n>>13))*3266489917u;return float(n^(n>>16))/4294967295.;}
+float vn(vec2 p,int s){ivec2 i=ivec2(floor(p));vec2 f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i,s),h1(i+ivec2(1,0),s),f.x),mix(h1(i+ivec2(0,1),s),h1(i+ivec2(1,1),s),f.x),f.y)*2.-1.;}
+float rr(vec2 p,vec2 c,float hw,float r){vec2 q=abs(p-c)-hw+r;return length(max(q,0.))+min(max(q.x,q.y),0.)-r;}
+#define SD(p) rr(p,vec2(60.,60.),50.,22.)
+`;
+// stand-in for the real snow model: R = snow thickness (mm), G = melt source (mm/s), B = badge mask
+const FS_ICE = `#version 300 es
+precision highp float;precision highp int;uniform float t,heat,off;out vec4 o;${NO}
+void main(){vec2 p=gl_FragCoord.xy/512.*120.;float sd=SD(p);
+ float e=36.+7.*vn(vec2(p.x/13.,1.5),4)+4.*vn(p/6.,5)+3.*sin(p.x/9.)-t*heat*1.1-off;
+ float th=clamp((e-p.y)/3.,0.,1.)*8.*step(sd,-.4);
+ o=vec4(th,th>0.?heat*.11*max(0.,1.+1.1*vn(p/5.,9)):0.,clamp(.5-sd/.235,0.,1.),1.);}`;
+const FS = `#version 300 es
+precision highp float;precision highp int;precision highp sampler2D;
+uniform sampler2D S,I;uniform vec3 view;uniform float res,size;uniform vec4 dr[24];out vec4 o;${NO}
+vec3 art(vec2 p){vec3 y=vec3(.973,.429,.0086),k=vec3(.012,.012,.014),w=vec3(.93);float a=.06;
+ vec3 c=y;float d=length(p-vec2(60.,47.));
+ c=mix(c,w,smoothstep(a,-a,d-24.));c=mix(c,k,smoothstep(a,-a,d-15.));
+ float b1=max(abs(p.x-60.)-35.,abs(p.y-87.)-5.),b2=max(abs(p.x-60.)-35.,abs(p.y-99.)-3.);
+ c=mix(c,k,smoothstep(a,-a,b1));c=mix(c,w,smoothstep(a,-a,b2));return c;}
+// cubic B-spline height and gradient: 16 fetches, C2 smooth
+vec3 hg(vec2 mm){float n=float(textureSize(S,0).x);vec2 x=mm/size*n-.5,i=floor(x),f=x-i;
+ vec2 f2=f*f,f3=f2*f;vec2 w[4],d[4];
+ w[0]=(1.-3.*f+3.*f2-f3)/6.;w[1]=(4.-6.*f2+3.*f3)/6.;w[2]=(1.+3.*f+3.*f2-3.*f3)/6.;w[3]=f3/6.;
+ d[0]=(-1.+2.*f-f2)*.5;d[1]=(-4.*f+3.*f2)*.5;d[2]=(1.+2.*f-3.*f2)*.5;d[3]=f2*.5;
+ vec3 r=vec3(0.);for(int b=0;b<4;b++)for(int a=0;a<4;a++){float h=texelFetch(S,clamp(ivec2(i)+ivec2(a-1,b-1),ivec2(0),ivec2(int(n)-1)),0).r;
+  r+=h*vec3(w[a].x*w[b].y,d[a].x*w[b].y,w[a].x*d[b].y);}
+ return vec3(r.x,r.yz*n/size);}
+float hs(vec2 mm){float n=float(textureSize(S,0).x);vec2 x=mm/size*n-.5,f=fract(x);ivec2 i=ivec2(floor(x));
+ return mix(mix(texelFetch(S,i,0).r,texelFetch(S,i+ivec2(1,0),0).r,f.x),mix(texelFetch(S,i+ivec2(0,1),0).r,texelFetch(S,i+ivec2(1,1),0).r,f.x),f.y);}
+float ss(float a,float b,float x){return smoothstep(a,b,x);}
+float boxl(vec2 r,vec2 c,vec2 h,float s){vec2 q=abs(r-c)-h;return ss(s,-s,length(max(q,0.))+min(max(q.x,q.y),0.)-.05);}
+void main(){
+ float px=view.z/res;vec2 p=view.xy+vec2(gl_FragCoord.x,res-gl_FragCoord.y)*px;
+ float sd=SD(p),on=ss(px,-px,sd);
+ vec3 ice=texture(I,p/size).rgb;
+ // --- panel
+ vec3 base=art(p)*(1.06-.12*p.y/120.);
+ vec3 wall=mix(vec3(.050,.056,.064),vec3(.024,.027,.031),p.y/120.);
+ wall*=1.-.45*ss(9.,0.,rr(p,vec2(60.,63.),50.,22.));
+ // contact shadow plus a small caustic under each drop
+ float sh=0.,ca=0.;for(int i=0;i<8;i++){float a=float(i)*.785+.3;vec2 q=vec2(cos(a),sin(a));
+   sh+=min(hs(p-vec2(.08,.55)+q*.38),.6)*1.7;ca+=min(hs(p-vec2(.05,1.15)+q*.22),1.4);}
+ sh=clamp(sh/8.,0.,1.);
+ vec3 bg=mix(wall,base*(1.-.66*sh)+vec3(.012),on);
+ // --- water
+ vec3 w=hg(p);
+ if(sd>-.3&&w.x>0.){float e=.26;w=.25*(hg(p+vec2(e,e))+hg(p+vec2(-e,e))+hg(p+vec2(e,-e))+hg(p-vec2(e,e)));w.yz*=mix(1.,.62,ss(-.3,.5,sd));} // steep hanging edge: wider kernel
+ float h=w.x;vec2 g=w.yz;
+ float cov=ss(.022,.070,h);
+ vec3 n=normalize(vec3(-g,1.));float sl=length(g);
+ // refraction through the free surface onto the enamel h below
+ vec3 R=refract(vec3(0.,0.,-1.),n,1./1.333);
+ vec2 off=R.xy/max(-R.z,.2)*h; vec2 lp=p+off*4.;
+ vec3 tr=mix(vec3(.04),art(lp),ss(px*2.,-px*2.,SD(lp)));
+ // light entering the drop from the box above is gathered at its lower side: inverted gradient
+ float body=ss(.04,.45,h), v=n.y;             // y down: v>0 = lower half of the drop
+ float lit=1.+body*(v>0.?.75*ss(0.,.62,v):-.74*ss(0.,.60,-v));
+ lit*=1.-.55*ss(.62,1.25,sl)*ss(.45,-.10,v);   // dark rim, top and sides
+ lit*=1.-.20*body;
+ lit+=.30*body*ss(.30,.58,v)*ss(.80,.62,v);     // focused crescent low in the drop
+ tr*=max(lit,.10); tr+=vec3(1.,.96,.88)*.10*body*ss(.25,.6,v);
+ // hanging over the edge: no enamel behind, so the drop is lit by the room: dark core, bright low crescent, bright rim
+ float thk=ss(.10,1.5,h);vec3 hang=wall*mix(1.25,.70,thk)+vec3(.95,1.,1.08)*(.20*(1.-thk)*(1.-thk)*(.35+.65*max(v,0.))+.13*ss(.30,.62,v)*ss(.80,.60,v)+.02);
+ tr=mix(tr,hang,1.-on);
+ float F=.02+.98*pow(1.-n.z,5.);
+ vec3 r=reflect(vec3(0.,0.,-1.),n);
+ float env=mix(.10,.55,ss(.3,-.9,r.y));
+ float sp=boxl(r.xy,vec2(-.10,-.66),vec2(.24,.13),.035)*step(0.,r.z+.2);
+ float s2=boxl(r.xy,vec2(.42,.60),vec2(.05,.05),.06)*.12;
+ vec3 wc=tr*(1.-F)+env*F+vec3(1.,.985,.96)*s2*ss(.03,.12,h);
+ wc=mix(wc,vec3(1.,.995,.98),sp*.97*ss(.03,.12,h));
+ vec3 col=mix(bg,wc,cov);
+ // free-falling drips (CPU particles)
+ for(int i=0;i<24;i++){vec4 d=dr[i];if(d.z<=0.)continue;vec2 q=(p-d.xy)/vec2(d.z/sqrt(d.w),d.z*d.w);float l=dot(q,q);if(l<1.2){float z=sqrt(max(0.,1.-l));
+   vec3 m=vec3(q,z);vec3 rr_=reflect(vec3(0.,0.,-1.),m);vec3 dc=wall*(1.6+1.6*q.y)+vec3(.05)*(1.-z)+boxl(rr_.xy,vec2(-.10,-.66),vec2(.24,.13),.05)*1.4+.25*pow(1.-z,4.);
+   col=mix(col,dc,ss(1.05,.95,l));}}
+ // stand-in snow
+ float sn=ss(.0,1.3,ice.r+.7*vn(p*2.3,12)+.5*vn(p*5.1,13))*on*step(.001,ice.r);
+ float e=ice.r-texture(I,(p+vec2(.3,.9))/size).r;
+ col=mix(col,vec3(.80,.84,.90)*(.93+.05*vn(p*3.,11)+.04*vn(p*9.,14))-max(e,0.)*.05,sn);
+ col=col/(1.+max(max(col.r,max(col.g,col.b))-1.,0.));
+ o=vec4(pow(clamp(col,0.,1.),vec3(1./2.2)),1.);}`;
+const prog = fs => { const p = gl.createProgram(); for (const [t, s] of [[gl.VERTEX_SHADER, VS], [gl.FRAGMENT_SHADER, fs]]) { const h = gl.createShader(t); gl.shaderSource(h, s); gl.compileShader(h); if (!gl.getShaderParameter(h, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(h)); gl.attachShader(p, h); } gl.linkProgram(p); return p; };
+const pI = prog(FS_ICE), pD = prog(FS), vao = gl.createVertexArray();
+const it = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, it); gl.texStorage2D(gl.TEXTURE_2D, 1, gl.RGBA16F, 512, 512);
+for (const w of [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T]) gl.texParameteri(gl.TEXTURE_2D, w, gl.CLAMP_TO_EDGE);
+gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+const ifb = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, ifb); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, it, 0);
+film.ice = film.src = film.mask = it; film.srcCh = [0, 1, 0, 0]; film.maskCh = [0, 0, 1, 0];
+let T = 0, heat = num('heat', 1), parts = [], view = (Q.get('view') || '0,0,120').split(',').map(Number), log = [];
+function ice() {
+  gl.useProgram(pI); gl.bindVertexArray(vao); gl.bindFramebuffer(gl.FRAMEBUFFER, ifb); gl.viewport(0, 0, 512, 512);
+  gl.uniform1f(gl.getUniformLocation(pI, 't'), T); gl.uniform1f(gl.getUniformLocation(pI, 'heat'), heat); gl.uniform1f(gl.getUniformLocation(pI, 'off'), num('off', 0)); gl.drawArrays(gl.TRIANGLES, 0, 3);
+}
+function step() {
+  ice(); film.srcGain = T < .5 ? num('pre', 7) : 1; film.step(); T += 1 / 60;   // first half second soaks the stand-in snow
+  for (const d of film.takeDrips()) { log.push([+T.toFixed(2), +d.x.toFixed(1), +d.volume.toFixed(1)]); parts.push({ x: d.x, y: d.y, r: d.r, v: Math.max(d.vy, 30) }); }
+  for (const q of parts) { q.v += 9810 * .12 / 60; q.y += q.v / 60; } parts = parts.filter(q => q.y < 130);
+}
+function draw(v = view) {
+  gl.useProgram(pD); gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.viewport(0, 0, res, res); gl.bindVertexArray(vao);
+  gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, film.state); gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, it);
+  const U = k => gl.getUniformLocation(pD, k); gl.uniform1i(U('S'), 0); gl.uniform1i(U('I'), 1); gl.uniform3fv(U('view'), v); gl.uniform1f(U('res'), res); gl.uniform1f(U('size'), film.o.size);
+  const a = new Float32Array(96); parts.slice(0, 24).forEach((q, i) => a.set([q.x, q.y, q.r, 1 + Math.min(q.v / 1500, .35)], i * 4)); gl.uniform4fv(U('dr'), a); gl.drawArrays(gl.TRIANGLES, 0, 3);
+}
+let sd = 7; const rnd = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+if (num('seed', 130)) { ice(); for (let i = 0; i < num('seed', 130); i++) { const g = Math.sqrt(-2 * Math.log(rnd())) * Math.cos(6.283 * rnd()), w = Math.min(6, Math.max(1, 2.1 * Math.exp(.5 * g))), x = 15 + 90 * rnd(), y = 45 + 60 * rnd(); if (Math.hypot(Math.max(Math.abs(x - 60) - 28, 0), Math.max(Math.abs(y - 60) - 28, 0)) < 21 - w / 2) film.splat(x, y, w, .75); } }
+for (const d of (Q.get('drops') || '').split(';').filter(Boolean)) film.splat(...d.split(',').map(Number), .8);
+Object.assign(window, { film, step, draw, gl, log, setHeat: h => heat = h, ice,
+  loadState(a) { gl.bindTexture(gl.TEXTURE_2D, film.state); gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, film.o.N, film.o.N, gl.RGBA, gl.FLOAT, a); }, parts: () => parts });
+Object.defineProperty(window, "T", { get: () => T });
+window.ready = true;
+if (!num('manual', 0)) { let n = 0, t0 = performance.now(); const L = () => { step(); draw(); if (++n % 30 == 0) { const t = performance.now(); document.getElementById('i').textContent = (30000 / (t - t0)).toFixed(0) + ' fps  drips ' + log.length; t0 = t; } requestAnimationFrame(L); }; L(); }
+</script>

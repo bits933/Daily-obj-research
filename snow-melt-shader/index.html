@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Snow formed</title>
+<meta name="claude:search" content="An interactive 3D snow melting piece. A rounded-square badge with a raised R and star, sculpted from white powder snow on black, melts as you turn a heat dial from -20 to 100 degrees; water beads, runs and drips, and the yellow, black and white logo underneath appears. Holding the pointer on the snow acts as a heat gun, and going below zero grows the frost back. A WebGL shader and water drop simulation, also known as an ice melt or logo reveal.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono&display=swap">
+<style>
+:root{color-scheme:dark;--snow:#e9edf4;--dim:#9aa1ad;--line:#3a3e46;--heat:#fcaf17}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#000;color:var(--snow);font:16px/1.4 "Space Mono",ui-monospace,Menlo,Consolas,monospace;overflow:hidden;-webkit-tap-highlight-color:transparent}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:crosshair}
+#panel{position:fixed;inset:auto 0 0;padding:14px max(5vw,16px) max(18px,env(safe-area-inset-bottom));display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px clamp(18px,4vw,48px);align-items:center;max-width:1080px;margin-inline:auto;pointer-events:none}
+#panel>*{pointer-events:auto}
+#hint{grid-column:1/-1;margin:0;text-align:center;color:var(--dim);font-size:14px;transition:opacity .6s;pointer-events:none}
+#hint.gone{opacity:0}
+#temp{font-size:clamp(34px,5vw,46px);line-height:1;font-variant-numeric:tabular-nums;width:6.1ch;margin:0;white-space:nowrap;text-align:right}
+#temp small{font-size:.5em;color:var(--dim);margin-left:.15em;vertical-align:.55em}
+#dial{display:grid}
+#heat{appearance:none;-webkit-appearance:none;width:100%;height:44px;margin:0;background:none;cursor:grab;--at:.07}
+#heat:active{cursor:grabbing}
+#heat::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--c) calc(var(--at)*(100% - 30px) + 15px),var(--line) 0)}
+#heat::-moz-range-track{height:6px;border-radius:3px;background:var(--line)}
+#heat::-moz-range-progress{height:6px;border-radius:3px;background:var(--c)}
+#heat{--c:color-mix(in oklab,var(--heat) calc(clamp(0,(var(--at) - .1667)*4,1)*100%),var(--snow))}
+#heat::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-12px;border-radius:9px;background:var(--c);border:0;box-shadow:0 0 0 4px #000}
+#heat::-moz-range-thumb{width:30px;height:30px;border-radius:9px;background:var(--c);border:0;box-shadow:0 0 0 4px #000}
+#heat:focus{outline:none}
+#heat:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 3px #000,0 0 0 6px var(--snow)}
+#heat:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px #000,0 0 0 6px var(--snow)}
+#ticks{position:relative;height:20px;margin:-6px 15px 0;color:var(--dim);font-size:13px}
+#ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+button{font:inherit;font-size:15px;color:var(--snow);background:#000;border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 16px;cursor:pointer}
+button:hover{border-color:var(--snow)}button:focus-visible{outline:3px solid var(--snow);outline-offset:3px}
+button:disabled,#heat:disabled{opacity:.4;cursor:default}
+#notice{position:fixed;inset:0;display:grid;place-items:center;padding:24px;margin:0;text-align:center}#notice[hidden]{display:none}#notice{max-width:46ch;margin:auto}
+@media(max-width:640px){#panel{grid-template-columns:1fr auto;gap:2px 16px}#temp{text-align:left;font-size:38px;width:auto}#dial{grid-column:1/-1;grid-row:3}}
+@media(prefers-reduced-motion:reduce){#hint{transition:none}}
+</style>
+</head>
+<body>
+<canvas id="view" role="img" aria-label="A rounded-square badge with an R and a star, sculpted from powder snow. Heat melts it to show the enamel logo underneath."></canvas>
+<p id="notice" role="status" hidden></p>
+<div id="panel">
+  <p id="hint">Turn up the heat, or hold on the snow to melt it there</p>
+  <p id="temp"><output id="read" for="heat">−12</output><small>°C</small></p>
+  <div id="dial">
+    <input id="heat" type="range" min="-20" max="100" step="1" value="-12" aria-label="Heat">
+    <div id="ticks" aria-hidden="true"><span style="left:0">−20</span><span style="left:16.67%">0</span><span style="left:58.33%">50</span><span style="left:100%">100</span></div>
+  </div>
+  <button id="fresh" type="button">Fresh snow</button>
+</div>
+<script src="src/logo.js"></script>
+<script src="src/sculpt.js"></script>
+<script src="src/gl.js"></script>
+<script src="src/shaders-snow.js"></script>
+<script src="src/shaders-melt.js"></script>
+<script src="src/shaders-water.js"></script>
+<script src="src/shaders-view.js"></script>
+<script src="src/drops.js"></script>
+<script src="src/main.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
